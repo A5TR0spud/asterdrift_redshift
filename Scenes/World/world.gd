@@ -3,8 +3,10 @@ extends Node2D
 var MaxTime : float = 30.0
 var PowerDrain : float = 1.0
 
-@onready var TimeBar = $CanvasLayer/Control/EnergyMeter
-@onready var TimeLabel = $CanvasLayer/Control/EnergyMeter/EnergyLabel
+@onready var energy_bar = $CanvasLayer/Control/EnergyMeter
+@onready var energy_label = $CanvasLayer/Control/EnergyMeter/EnergyLabel
+@onready var time_spent_label = $CanvasLayer/Control/EnergyMeter/VBoxContainer/TimeSpentLabel
+@onready var energy_drain_label = $CanvasLayer/Control/EnergyMeter/VBoxContainer/EnergyDrainLabel
 @onready var EndScreen = $CanvasLayer/Control/EndRunScreenControl
 @onready var Player = $Player
 @onready var KillButton = $CanvasLayer/Control/EndRunButton
@@ -15,7 +17,7 @@ var PowerDrain : float = 1.0
 @onready var ChargeStatus = $CanvasLayer/Control/EnergyMeter/EnergyStatuses/Charger
 @onready var ChargeIndicator = $CanvasLayer/Control/EnergyMeter/Charger
 @onready var DecorationSpawner = $DecorationSpawner
-@onready var CollectableScene := preload("res://Scenes/World/Decoration/collectable.tscn")
+var CollectableScene := preload("res://Scenes/World/Decoration/collectable.tscn")
 @onready var ResourceMonitor := $CanvasLayer/Control/Resources/Inventory/Run/ResourceCounter
 @onready var ResourceInventory := $CanvasLayer/Control/Resources/Inventory
 @onready var HangarInventory := $CanvasLayer/Control/Resources/Inventory/Hangar/ResourceCounter
@@ -35,8 +37,8 @@ func _ready():
 	EndScreen.hide()
 	MaxTime = _getStartingEnergy()
 	RunHandler.TimeLeft = MaxTime
-	TimeBar.max_value = MaxTime
-	TimeBar.size.x = MaxTime * 8
+	energy_bar.max_value = MaxTime
+	energy_bar.size.x = MaxTime * 8
 	FarmedOrganics = 0
 	RTGEnergy = 0
 	_updateDisplay()
@@ -170,11 +172,11 @@ func _physics_process(delta):
 	_updateDisplay()
 	
 func _updateDisplay():
-	TimeBar.value = RunHandler.TimeLeft
-	var toDisplay : String = String.num(RunHandler.TimeLeft, 1)
-	if !toDisplay.contains("."):
-		toDisplay += ".0"
-	TimeLabel.text = toDisplay
+	energy_bar.value = RunHandler.TimeLeft
+	var toDisplay : String = String.num(RunHandler.TimeLeft, 1).pad_decimals(1)
+	energy_label.text = toDisplay
+	time_spent_label.text = Utils.seconds_to_string(RunHandler.TimeSpent)
+	energy_drain_label.text = String.num(-PowerDrain, 1).pad_decimals(1)
 	
 	if UpgradesManager.Load("ResourceMonitor") > 0:
 		ResourceMonitor.Display = RunHandler.BayMats

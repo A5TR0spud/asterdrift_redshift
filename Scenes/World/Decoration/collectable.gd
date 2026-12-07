@@ -103,9 +103,9 @@ func _tryUpcycle(type: Materials.Mats, Sources: Array[Notification.Sources]) -> 
 	UpcyclerCount += 1
 	if UpcyclerCount % 7 == 0:
 		RunHandler.UpcyclerCount += 1
-		if RunHandler.UpcyclerCount >= 250 && type != Materials.Mats.Components:
+		if RunHandler.UpcyclerCount >= CoreAssemblerClass.get_upcycles_per_core() && type != Materials.Mats.Components:
 			RunHandler.AddResource(Materials.Mats.Components)
-			RunHandler.UpcyclerCount -= 250
+			RunHandler.UpcyclerCount -= CoreAssemblerClass.get_upcycles_per_core()
 			Sources.append(TransformNotification.Sources.UPCYCLER)
 			NotificationsManager.SendTransformNotification(type, Materials.Mats.Components, Sources)
 			toReturn = true

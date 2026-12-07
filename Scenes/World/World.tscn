@@ -24,6 +24,7 @@
 [ext_resource type="Texture2D" uid="uid://cthbemr8dqafd" path="res://Assets/Hangar/Resources/Backup.png" id="12_bchvh"]
 [ext_resource type="Script" uid="uid://bmwsw4reyp0tv" path="res://Scenes/World/notifactions_manager.gd" id="16_0jwnj"]
 [ext_resource type="FontFile" uid="uid://bj06oub24ay2o" path="res://Assets/Font/Aster.ttf" id="18_daekn"]
+[ext_resource type="Texture2D" uid="uid://da6wmte4jwh7k" path="res://Assets/Hangar/Resources/Clock.png" id="21_hlwfy"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_5h2dj"]
 radius = 256.0
@@ -82,9 +83,6 @@ corner_radius_bottom_right = 5
 corner_detail = 1
 anti_aliasing = false
 
-[sub_resource type="LabelSettings" id="LabelSettings_d6e1y"]
-font = ExtResource("18_daekn")
-
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r3vni"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_obs6t"]
@@ -93,6 +91,13 @@ border_width_bottom = 5
 border_color = Color(0.239216, 0.458824, 0.815686, 1)
 corner_radius_top_right = 4
 corner_radius_bottom_left = 4
+corner_detail = 1
+anti_aliasing = false
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ecorn"]
+bg_color = Color(0.29639998, 0.30732, 0.39, 1)
+corner_radius_top_left = 5
+corner_radius_bottom_right = 5
 corner_detail = 1
 anti_aliasing = false
 
@@ -389,7 +394,6 @@ offset_right = 6.0
 grow_vertical = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_ehodu")
 text = "30.0"
-label_settings = SubResource("LabelSettings_d6e1y")
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -437,6 +441,52 @@ texture = ExtResource("12_bchvh")
 expand_mode = 2
 stretch_mode = 4
 metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/EnergyMeter" unique_id=1839337669]
+layout_mode = 0
+offset_left = -99.0
+offset_top = 26.0
+offset_right = 6.0
+offset_bottom = 40.0
+theme_override_constants/separation = 2
+
+[node name="TimeSpentLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer" unique_id=145356008]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ecorn")
+text = "30s"
+horizontal_alignment = 1
+
+[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer/TimeSpentLabel" unique_id=1746705352]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = -4.5
+offset_right = 13.0
+offset_bottom = 4.5
+grow_vertical = 2
+texture = ExtResource("21_hlwfy")
+stretch_mode = 2
+
+[node name="EnergyDrainLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer" unique_id=2084329398]
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ecorn")
+text = "-1/s"
+horizontal_alignment = 1
+
+[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer/EnergyDrainLabel" unique_id=1110968956]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 4.0
+offset_top = -4.5
+offset_right = 13.0
+offset_bottom = 4.5
+grow_vertical = 2
+texture = ExtResource("10_k0f34")
+stretch_mode = 2
 
 [node name="EndRunScreenControl" type="Control" parent="CanvasLayer/Control" unique_id=1169246083]
 layout_mode = 1

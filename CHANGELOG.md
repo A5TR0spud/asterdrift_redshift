@@ -2,7 +2,9 @@
 
 ### Additions
 
-* Core Assembler icon in hangar now shows production time in addition to time left
+* Core Assembler icon in hangar now shows time per core in addition to time left
+* Upcycler now displays how many conversions are left until it produces a core
+* Time spent and energy drain are now displayed (with relevant upgrades)
 
 ### Changes
 
@@ -16,11 +18,16 @@
 * Adjusted Swift Assembly price:
 	* 0 organics -> 16
 	* 1 core -> 0
+* Buffed Mass Driver price:
+	* 40 synthetic -> 35
+	* 1 core -> 0
 * Buffed Hephaestus:
 	* 80 metal -> 64
 	* 80 ceramic -> 64
 	* 3 cores -> 1
 	* Now also grants Furnace +1 energy generation
+* Buffed Upcycler:
+	* 250 conversions per core -> 200
 
 ### Fixes
 

@@ -39,6 +39,10 @@ window/stretch/aspect="expand"
 window/stretch/scale_mode="integer"
 mouse_cursor/custom_image="res://Cursor.png"
 
+[gui]
+
+theme/custom_font="uid://bj06oub24ay2o"
+
 [input]
 
 forward={

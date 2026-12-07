@@ -340,9 +340,8 @@ resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
 Ceramics = 8
-Synthetics = 40
+Synthetics = 35
 Organics = 8
-Components = 1
 
 [sub_resource type="Resource" id="Resource_c61pu"]
 resource_local_to_scene = true
@@ -724,26 +723,52 @@ offset_right = 104.5
 offset_bottom = 240.5
 layout_direction = 1
 mouse_filter = 2
-theme_override_constants/v_separation = -6
 script = ExtResource("5_k7a2t")
 
-[node name="Max" type="Label" parent="CanvasLayer/Control/CoreAssembler" unique_id=996982210]
+[node name="CoreASM" type="VBoxContainer" parent="CanvasLayer/Control/CoreAssembler" unique_id=1372598395]
+layout_mode = 2
+theme_override_constants/separation = -6
+
+[node name="Max" type="Label" parent="CanvasLayer/Control/CoreAssembler/CoreASM" unique_id=996982210]
 layout_mode = 2
 size_flags_horizontal = 4
 text = "5:00"
 label_settings = SubResource("LabelSettings_pwxsx")
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/CoreAssembler" unique_id=329523291]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/CoreAssembler/CoreASM" unique_id=329523291]
 z_index = -1
 custom_minimum_size = Vector2(32, 0)
 layout_mode = 2
 texture = ExtResource("39_25wo3")
 expand_mode = 4
 
-[node name="Timeleft" type="Label" parent="CanvasLayer/Control/CoreAssembler" unique_id=1972484588]
+[node name="Timeleft" type="Label" parent="CanvasLayer/Control/CoreAssembler/CoreASM" unique_id=1972484588]
 layout_mode = 2
 size_flags_horizontal = 4
 text = "5:00"
+label_settings = SubResource("LabelSettings_pwxsx")
+
+[node name="CoreUpcycle" type="VBoxContainer" parent="CanvasLayer/Control/CoreAssembler" unique_id=1791504900]
+layout_mode = 2
+theme_override_constants/separation = -6
+
+[node name="Max" type="Label" parent="CanvasLayer/Control/CoreAssembler/CoreUpcycle" unique_id=1925143131]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "250"
+label_settings = SubResource("LabelSettings_pwxsx")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/CoreAssembler/CoreUpcycle" unique_id=1056051883]
+z_index = -1
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+texture = ExtResource("59_vay1v")
+expand_mode = 4
+
+[node name="Timeleft" type="Label" parent="CanvasLayer/Control/CoreAssembler/CoreUpcycle" unique_id=1713508473]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "250"
 label_settings = SubResource("LabelSettings_pwxsx")
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control" unique_id=1052180632]
@@ -1592,7 +1617,7 @@ NAME = "Upcycler"
 DESCRIPTION = "Every 7th resource collected also collects
 a copy of the resource you have the least
 of in the bay.
-Every 250th activation instead converts the
+Every 200th activation instead converts the
 resource into a core."
 INTERNAL_NAME = "Upcycler"
 SPRITE = ExtResource("59_vay1v")
