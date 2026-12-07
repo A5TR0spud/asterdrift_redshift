@@ -5,8 +5,20 @@ const INITIAL_TIME_PER_CORE: float = 180.0
 
 var _timeLeft: float = INITIAL_TIME_PER_CORE
 
+@onready var max_label: Label = $Max
+@onready var time_label: Label = $Timeleft
+
 func _ready():
 	_reload()
+
+func _seconds_to_string(time: float) -> String:
+	var minutes: int = floori(time / 60.0)
+	var seconds: int = int(time) % 60
+	var o: String = ""
+	o += str(minutes)
+	o += ":"
+	o += str(seconds).pad_zeros(2)
+	return o
 
 func _reload():
 	visible = UpgradesManager.Load("CoreAssembler") > 0
@@ -19,9 +31,8 @@ func _reload():
 		MaterialsManager.Mats.Components += 1
 	DataManager.Save("coreAssemblyTimeLeft", _timeLeft)
 	MaterialsManager.Save()
-	var minutes: int = floori(_timeLeft / 60.0)
-	var seconds: int = int(_timeLeft) % 60
-	$Label.text = String.num(minutes, 0) + ":" + ("0" if seconds < 10 else "") + String.num(seconds, 0) 
+	max_label.text = _seconds_to_string(GetTimePerCore())
+	time_label.text = _seconds_to_string(_timeLeft)
 
 static func GetTimePerCore() -> float:
 	var x: float = INITIAL_TIME_PER_CORE

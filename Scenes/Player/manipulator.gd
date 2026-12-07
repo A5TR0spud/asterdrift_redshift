@@ -30,7 +30,7 @@ func _ready():
 	if !Engine.is_editor_hint():
 		GrabBox.position = Vector2(0, 0)
 		show()
-	Extendo.points[0] = Vector2(0, 0)
+	Extendo.set_point_position(0, Vector2(0, 0))
 	ManipCo.shape.radius = RANGE
 	Target = null
 	GraspedCollectable = null
@@ -103,7 +103,7 @@ func _applyArm():
 		ArmBase.show()
 	ArmBase.rotation = GrabBox.position.angle() - deg_to_rad(90)
 	ForeArm.position = Vector2(0, extend - 13)
-	Extendo.points[1] = Vector2(0, extend - 12)
+	Extendo.set_point_position(1, Vector2(0, extend - 12))
 	LHSGrab.rotation_degrees = -45 if GraspedCollectable == null else 0
 	RHSGrab.rotation_degrees = 45 if GraspedCollectable == null else 0
 

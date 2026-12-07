@@ -1,4 +1,4 @@
-[gd_scene load_steps=173 format=3 uid="uid://cm7727ch8vbsr"]
+[gd_scene format=3 uid="uid://cm7727ch8vbsr"]
 
 [ext_resource type="Script" uid="uid://b4hhr78baxh8e" path="res://Scenes/Hangar/hangar.gd" id="1_pl6hy"]
 [ext_resource type="Script" uid="uid://yry1f825xbe4" path="res://Scenes/Hangar/control.gd" id="1_xd6br"]
@@ -92,91 +92,66 @@
 [ext_resource type="Texture2D" uid="uid://cdn0o53tq707s" path="res://Assets/Hangar/Upgrades/Press.png" id="77_x60do"]
 [ext_resource type="Texture2D" uid="uid://ckfhwuum7la0y" path="res://Assets/Hangar/Upgrades/BorealisStation.png" id="91_xsyma"]
 
-[sub_resource type="Resource" id="Resource_cv8oa"]
+[sub_resource type="Resource" id="Resource_07tjk"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_pwxsx"]
 font = ExtResource("4_lt2yv")
 
-[sub_resource type="Resource" id="Resource_axi6p"]
+[sub_resource type="Resource" id="Resource_mmwd6"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 1
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_km3c3"]
+[sub_resource type="Resource" id="Resource_6gvlm"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 1
 Ceramics = 3
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_nyedo"]
+[sub_resource type="Resource" id="Resource_324hj"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 10
 Ceramics = 32
-Synthetics = 0
 Organics = 10
 Components = 1
 
-[sub_resource type="Resource" id="Resource_daqij"]
+[sub_resource type="Resource" id="Resource_rjesg"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 5
 Ceramics = 10
-Synthetics = 0
 Organics = 5
-Components = 0
 
-[sub_resource type="Resource" id="Resource_xxs1w"]
+[sub_resource type="Resource" id="Resource_48ygj"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 20
 Ceramics = 44
-Synthetics = 0
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_yy566"]
+[sub_resource type="Resource" id="Resource_vnuel"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 48
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_2htjq"]
+[sub_resource type="Resource" id="Resource_raah3"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 16
 Ceramics = 52
 Synthetics = 16
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_54xce"]
+[sub_resource type="Resource" id="Resource_sr860"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 24
 Ceramics = 42
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_8h8fd"]
+[sub_resource type="Resource" id="Resource_sbjeq"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 30
@@ -185,25 +160,23 @@ Synthetics = 30
 Organics = 60
 Components = 3
 
-[sub_resource type="Resource" id="Resource_hbo26"]
+[sub_resource type="Resource" id="Resource_yhinj"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 24
 Ceramics = 32
 Synthetics = 24
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_unk4j"]
+[sub_resource type="Resource" id="Resource_m2phe"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 3
 Ceramics = 6
 Synthetics = 3
 Organics = 3
-Components = 0
 
-[sub_resource type="Resource" id="Resource_msins"]
+[sub_resource type="Resource" id="Resource_vikw6"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 16
@@ -212,232 +185,157 @@ Synthetics = 14
 Organics = 4
 Components = 1
 
-[sub_resource type="Resource" id="Resource_148e4"]
+[sub_resource type="Resource" id="Resource_trfhw"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 19
 Synthetics = 12
 Organics = 12
 Components = 1
 
-[sub_resource type="Resource" id="Resource_y8gh4"]
+[sub_resource type="Resource" id="Resource_5kiyi"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 10
 Ceramics = 15
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_6e1p1"]
+[sub_resource type="Resource" id="Resource_s6wpc"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 48
-Synthetics = 0
-Organics = 0
-Components = 0
 
 [sub_resource type="Resource" id="Resource_3wbvv"]
 script = ExtResource("4_fiej8")
 Metals = 10
 Ceramics = 30
-Synthetics = 0
 Organics = 10
 Components = 1
 metadata/_custom_type_script = "uid://dcs36b1pqptnh"
 
-[sub_resource type="Resource" id="Resource_gjcie"]
+[sub_resource type="Resource" id="Resource_tveah"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_y2qk2"]
+[sub_resource type="Resource" id="Resource_mnmjn"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_d2k57"]
+[sub_resource type="Resource" id="Resource_xun3a"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 4
 Ceramics = 4
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_0idft"]
+[sub_resource type="Resource" id="Resource_twy51"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ruk6o"]
+[sub_resource type="Resource" id="Resource_3fyos"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 2
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_iqxgi"]
+[sub_resource type="Resource" id="Resource_houdw"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 2
 Organics = 1
-Components = 0
 
-[sub_resource type="Resource" id="Resource_bjsy7"]
+[sub_resource type="Resource" id="Resource_riovi"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 1
-Ceramics = 0
 Synthetics = 2
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_w1q67"]
+[sub_resource type="Resource" id="Resource_0k6o1"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
-Ceramics = 0
 Synthetics = 8
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_d7mx3"]
+[sub_resource type="Resource" id="Resource_tcarb"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 12
-Ceramics = 0
 Synthetics = 20
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_lo3s5"]
+[sub_resource type="Resource" id="Resource_4krp8"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 4
 Synthetics = 20
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_yighi"]
+[sub_resource type="Resource" id="Resource_dtxrv"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 2
 Synthetics = 8
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_lfgh2"]
+[sub_resource type="Resource" id="Resource_nh5bq"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
-Ceramics = 0
 Synthetics = 10
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_fd43s"]
+[sub_resource type="Resource" id="Resource_3kq0x"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 8
 Synthetics = 20
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_oudbb"]
+[sub_resource type="Resource" id="Resource_r3e6c"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 10
-Ceramics = 0
 Synthetics = 20
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_4su56"]
+[sub_resource type="Resource" id="Resource_ygwhy"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 12
-Ceramics = 0
 Synthetics = 40
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_lid5j"]
+[sub_resource type="Resource" id="Resource_fvrha"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 4
 Synthetics = 8
 Organics = 4
-Components = 0
 
-[sub_resource type="Resource" id="Resource_kk1ec"]
+[sub_resource type="Resource" id="Resource_wefnk"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 2
 Organics = 2
-Components = 0
 
-[sub_resource type="Resource" id="Resource_15g7d"]
+[sub_resource type="Resource" id="Resource_hbp3s"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 2
-Ceramics = 0
 Synthetics = 2
 Organics = 2
-Components = 0
 
-[sub_resource type="Resource" id="Resource_1t1pc"]
+[sub_resource type="Resource" id="Resource_82cda"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 10
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_qbfjt"]
+[sub_resource type="Resource" id="Resource_4d7sx"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 15
-Ceramics = 0
 Synthetics = 30
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_5sb37"]
+[sub_resource type="Resource" id="Resource_ma44v"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 20
 Organics = 12
-Components = 0
 
-[sub_resource type="Resource" id="Resource_qlukr"]
+[sub_resource type="Resource" id="Resource_errl6"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
@@ -446,250 +344,178 @@ Synthetics = 40
 Organics = 8
 Components = 1
 
-[sub_resource type="Resource" id="Resource_cber5"]
+[sub_resource type="Resource" id="Resource_c61pu"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 4
 Ceramics = 4
-Synthetics = 0
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_vsrkx"]
+[sub_resource type="Resource" id="Resource_7y1sd"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 4
-Ceramics = 0
 Synthetics = 4
 Organics = 4
-Components = 0
 
-[sub_resource type="Resource" id="Resource_pmmu6"]
+[sub_resource type="Resource" id="Resource_nfwj4"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
 Ceramics = 2
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_7kw8l"]
+[sub_resource type="Resource" id="Resource_btb2h"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 14
 Ceramics = 8
 Synthetics = 8
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_fiaa4"]
+[sub_resource type="Resource" id="Resource_h71cb"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 32
 Ceramics = 16
 Synthetics = 12
-Organics = 0
 Components = 2
 
-[sub_resource type="Resource" id="Resource_tyodo"]
+[sub_resource type="Resource" id="Resource_6b85q"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 20
 Ceramics = 10
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_4ho7x"]
+[sub_resource type="Resource" id="Resource_8465h"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 6
-Ceramics = 0
-Synthetics = 0
 Organics = 6
-Components = 0
 
-[sub_resource type="Resource" id="Resource_8c7rl"]
+[sub_resource type="Resource" id="Resource_ynw4o"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 50
 Ceramics = 30
-Synthetics = 0
-Organics = 0
 Components = 2
 
-[sub_resource type="Resource" id="Resource_uuedo"]
+[sub_resource type="Resource" id="Resource_c8c21"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 30
 Ceramics = 50
-Synthetics = 0
-Organics = 0
 Components = 2
 
-[sub_resource type="Resource" id="Resource_q1x2r"]
+[sub_resource type="Resource" id="Resource_dgs0t"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 64
-Ceramics = 0
-Synthetics = 0
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_tp4ul"]
+[sub_resource type="Resource" id="Resource_b0qw6"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_irfwe"]
+[sub_resource type="Resource" id="Resource_mtpwj"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_54sj4"]
+[sub_resource type="Resource" id="Resource_bwu7r"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_r1s7n"]
+[sub_resource type="Resource" id="Resource_3icrg"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_u04gs"]
+[sub_resource type="Resource" id="Resource_1s2c7"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 24
-Ceramics = 0
 Synthetics = 8
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_7lodx"]
+[sub_resource type="Resource" id="Resource_kjgy2"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 28
 Ceramics = 16
 Synthetics = 16
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_lf1nv"]
+[sub_resource type="Resource" id="Resource_3acin"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 24
-Ceramics = 0
 Synthetics = 6
 Organics = 6
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ndgfn"]
+[sub_resource type="Resource" id="Resource_7m4g1"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 16
 Ceramics = 14
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_hk1ki"]
+[sub_resource type="Resource" id="Resource_655yx"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 58
 Ceramics = 28
 Synthetics = 28
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_j08se"]
+[sub_resource type="Resource" id="Resource_j1ffx"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 28
-Ceramics = 0
 Synthetics = 6
-Organics = 0
 Components = 1
 
-[sub_resource type="Resource" id="Resource_7f0nr"]
+[sub_resource type="Resource" id="Resource_eqrj3"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 1
 Ceramics = 1
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_it780"]
+[sub_resource type="Resource" id="Resource_kqavw"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 2
-Ceramics = 0
 Synthetics = 2
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ewipx"]
+[sub_resource type="Resource" id="Resource_sfo3n"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 1
 Organics = 2
-Components = 0
 
-[sub_resource type="Resource" id="Resource_dfjfp"]
+[sub_resource type="Resource" id="Resource_cves1"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 2
 Ceramics = 2
 Synthetics = 2
 Organics = 4
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ukqjc"]
+[sub_resource type="Resource" id="Resource_bvmbr"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 1
-Synthetics = 0
 Organics = 4
-Components = 0
 
-[sub_resource type="Resource" id="Resource_l28ra"]
+[sub_resource type="Resource" id="Resource_hl7dg"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 4
 Ceramics = 8
-Synthetics = 0
 Organics = 4
-Components = 0
 
-[sub_resource type="Resource" id="Resource_vk4mf"]
+[sub_resource type="Resource" id="Resource_u0esc"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 8
 Organics = 2
-Components = 0
 
-[sub_resource type="Resource" id="Resource_k56g5"]
+[sub_resource type="Resource" id="Resource_to8ex"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 6
@@ -698,7 +524,7 @@ Synthetics = 6
 Organics = 12
 Components = 1
 
-[sub_resource type="Resource" id="Resource_4e528"]
+[sub_resource type="Resource" id="Resource_vww7c"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
@@ -707,61 +533,49 @@ Synthetics = 8
 Organics = 30
 Components = 1
 
-[sub_resource type="Resource" id="Resource_710cu"]
+[sub_resource type="Resource" id="Resource_m1yyx"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 8
-Ceramics = 0
-Synthetics = 0
 Organics = 16
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ckjas"]
+[sub_resource type="Resource" id="Resource_iqs7d"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 10
 Ceramics = 4
-Synthetics = 0
 Organics = 8
-Components = 0
 
-[sub_resource type="Resource" id="Resource_xd0i2"]
+[sub_resource type="Resource" id="Resource_irs2t"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 16
-Synthetics = 0
 Organics = 64
 Components = 1
 
-[sub_resource type="Resource" id="Resource_gji7u"]
+[sub_resource type="Resource" id="Resource_cjo0j"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 80
-Ceramics = 80
-Synthetics = 0
+Metals = 64
+Ceramics = 64
 Organics = 24
-Components = 3
+Components = 1
 
-[sub_resource type="Resource" id="Resource_qa8vc"]
+[sub_resource type="Resource" id="Resource_xht7w"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
 Ceramics = 12
 Synthetics = 8
 Organics = 8
-Components = 0
 
-[sub_resource type="Resource" id="Resource_pcp64"]
+[sub_resource type="Resource" id="Resource_u0vvk"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 4
 Ceramics = 10
-Synthetics = 0
 Organics = 8
-Components = 0
 
-[sub_resource type="Resource" id="Resource_iqmyo"]
+[sub_resource type="Resource" id="Resource_m5i27"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 24
@@ -770,43 +584,30 @@ Synthetics = 24
 Organics = 24
 Components = 1
 
-[sub_resource type="Resource" id="Resource_8de2h"]
+[sub_resource type="Resource" id="Resource_gu62e"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 32
-Ceramics = 0
-Synthetics = 0
-Organics = 32
-Components = 3
+Metals = 48
+Organics = 48
 
-[sub_resource type="Resource" id="Resource_v0aau"]
+[sub_resource type="Resource" id="Resource_s2ryg"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 2
 Organics = 8
-Components = 0
 
-[sub_resource type="Resource" id="Resource_8n286"]
+[sub_resource type="Resource" id="Resource_3hagh"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
 Synthetics = 12
-Organics = 0
-Components = 1
+Organics = 16
 
-[sub_resource type="Resource" id="Resource_qruf7"]
+[sub_resource type="Resource" id="Resource_foa77"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
 Organics = 1
-Components = 0
 
-[sub_resource type="Resource" id="Resource_cv1xp"]
+[sub_resource type="Resource" id="Resource_24yvv"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
 Metals = 100
@@ -815,14 +616,13 @@ Synthetics = 100
 Organics = 100
 Components = 3
 
-[node name="Hangar" type="Node2D"]
+[node name="Hangar" type="Node2D" unique_id=1883616649]
 script = ExtResource("1_pl6hy")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
-visible = false
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1058876800]
 script = ExtResource("42_h2q48")
 
-[node name="Control" type="Control" parent="CanvasLayer"]
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=57651804]
 custom_minimum_size = Vector2(1, 1)
 layout_mode = 3
 anchors_preset = 15
@@ -840,7 +640,7 @@ mouse_filter = 2
 script = ExtResource("1_xd6br")
 metadata/_edit_use_anchors_ = true
 
-[node name="run" type="Button" parent="CanvasLayer/Control"]
+[node name="run" type="Button" parent="CanvasLayer/Control" unique_id=145667761]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -858,7 +658,7 @@ theme_override_font_sizes/font_size = 16
 text = "run"
 metadata/_edit_use_anchors_ = true
 
-[node name="main menu" type="Button" parent="CanvasLayer/Control"]
+[node name="main menu" type="Button" parent="CanvasLayer/Control" unique_id=1706313911]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 1.008
@@ -873,7 +673,7 @@ theme_override_font_sizes/font_size = 16
 text = "main menu"
 metadata/_edit_use_anchors_ = true
 
-[node name="ResourceCounter" parent="CanvasLayer/Control" instance=ExtResource("2_hd0wi")]
+[node name="ResourceCounter" parent="CanvasLayer/Control" unique_id=306171475 instance=ExtResource("2_hd0wi")]
 layout_mode = 1
 anchors_preset = -1
 offset_left = 32.0
@@ -881,11 +681,11 @@ offset_top = 32.0
 offset_right = 117.0
 offset_bottom = 118.0
 mouse_filter = 2
-Display = SubResource("Resource_cv8oa")
+Display = SubResource("Resource_07tjk")
 ALWAYS_SHOW = true
 metadata/_edit_use_anchors_ = true
 
-[node name="RESET" type="Button" parent="CanvasLayer/Control"]
+[node name="RESET" type="Button" parent="CanvasLayer/Control" unique_id=1623356820]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.00052
@@ -902,7 +702,7 @@ theme_override_font_sizes/font_size = 16
 text = "RESET"
 metadata/_edit_use_anchors_ = true
 
-[node name="CHEAT" type="Button" parent="CanvasLayer/Control"]
+[node name="CHEAT" type="Button" parent="CanvasLayer/Control" unique_id=1992748194]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -916,30 +716,37 @@ theme_override_fonts/font = ExtResource("4_lt2yv")
 theme_override_font_sizes/font_size = 16
 text = "CHEAT"
 
-[node name="CoreAssembler" type="GridContainer" parent="CanvasLayer/Control"]
-layout_direction = 1
+[node name="CoreAssembler" type="GridContainer" parent="CanvasLayer/Control" unique_id=878274868]
 layout_mode = 1
 offset_left = 32.5
 offset_top = 128.5
 offset_right = 104.5
 offset_bottom = 240.5
+layout_direction = 1
 mouse_filter = 2
-theme_override_constants/v_separation = -9
+theme_override_constants/v_separation = -6
 script = ExtResource("5_k7a2t")
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/CoreAssembler"]
-custom_minimum_size = Vector2(32, 0)
-layout_mode = 2
-texture = ExtResource("39_25wo3")
-expand_mode = 4
-
-[node name="Label" type="Label" parent="CanvasLayer/Control/CoreAssembler"]
+[node name="Max" type="Label" parent="CanvasLayer/Control/CoreAssembler" unique_id=996982210]
 layout_mode = 2
 size_flags_horizontal = 4
 text = "5:00"
 label_settings = SubResource("LabelSettings_pwxsx")
 
-[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control"]
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control/CoreAssembler" unique_id=329523291]
+z_index = -1
+custom_minimum_size = Vector2(32, 0)
+layout_mode = 2
+texture = ExtResource("39_25wo3")
+expand_mode = 4
+
+[node name="Timeleft" type="Label" parent="CanvasLayer/Control/CoreAssembler" unique_id=1972484588]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "5:00"
+label_settings = SubResource("LabelSettings_pwxsx")
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control" unique_id=1052180632]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -954,16 +761,16 @@ grow_horizontal = 2
 grow_vertical = 0
 texture = ExtResource("9_3ncyr")
 
-[node name="Camera2D" type="Camera2D" parent="."]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=724017218]
 script = ExtResource("4_j8p1n")
 speed = 196.0
 
-[node name="Background" type="CanvasLayer" parent="Camera2D"]
+[node name="Background" type="CanvasLayer" parent="Camera2D" unique_id=1398956399]
 layer = -1
 visible = false
 script = ExtResource("42_h2q48")
 
-[node name="TextureRect" type="TextureRect" parent="Camera2D/Background"]
+[node name="TextureRect" type="TextureRect" parent="Camera2D/Background" unique_id=1494319710]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -976,13 +783,13 @@ expand_mode = 2
 stretch_mode = 1
 metadata/_edit_use_anchors_ = true
 
-[node name="TechTree" type="Node2D" parent="Camera2D"]
+[node name="TechTree" type="Node2D" parent="Camera2D" unique_id=234669399]
 top_level = true
 script = ExtResource("4_eifcx")
 
-[node name="TopLeft" type="Node2D" parent="Camera2D/TechTree"]
+[node name="TopLeft" type="Node2D" parent="Camera2D/TechTree" unique_id=2102394072]
 
-[node name="RCSThrust" parent="Camera2D/TechTree/TopLeft" instance=ExtResource("4_r883k")]
+[node name="RCSThrust" parent="Camera2D/TechTree/TopLeft" unique_id=1265161924 instance=ExtResource("4_r883k")]
 position = Vector2(-64, -32)
 NAME = "Reaction Control System"
 DESCRIPTION = "Places a digital cursor in front of your ship.
@@ -993,11 +800,11 @@ When not inputting, the ship will apply a braking thrust.
 Improves rotation speed."
 INTERNAL_NAME = "RCSThrust"
 SPRITE = ExtResource("2_4ahhh")
-Cost = SubResource("Resource_axi6p")
+Cost = SubResource("Resource_mmwd6")
 
-[node name="Speed" type="Node2D" parent="Camera2D/TechTree/TopLeft"]
+[node name="Speed" type="Node2D" parent="Camera2D/TechTree/TopLeft" unique_id=54310248]
 
-[node name="AdvancedRCS" parent="Camera2D/TechTree/TopLeft/Speed" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="AdvancedRCS" parent="Camera2D/TechTree/TopLeft/Speed" unique_id=1918398817 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-160, -32)
 NAME = "Advanced RCS"
 DESCRIPTION = "Advanced RCS mitigates drifting.
@@ -1008,9 +815,9 @@ Further improves rotation speed."
 INTERNAL_NAME = "AdvancedRCS"
 SPRITE = ExtResource("7_3ljve")
 PARENT_UPGRADE = NodePath("../../RCSThrust")
-Cost = SubResource("Resource_km3c3")
+Cost = SubResource("Resource_6gvlm")
 
-[node name="Stage2" parent="Camera2D/TechTree/TopLeft/Speed" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Stage2" parent="Camera2D/TechTree/TopLeft/Speed" unique_id=395002270 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-288, -128)
 NAME = "Stage 2"
 DESCRIPTION = "While holding shift, the ship accelerates forward at
@@ -1018,9 +825,9 @@ DESCRIPTION = "While holding shift, the ship accelerates forward at
 INTERNAL_NAME = "Booster"
 SPRITE = ExtResource("10_uhh3a")
 PARENT_UPGRADE = NodePath("../CombustionARCS")
-Cost = SubResource("Resource_nyedo")
+Cost = SubResource("Resource_324hj")
 
-[node name="CombustionARCS" parent="Camera2D/TechTree/TopLeft/Speed" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="CombustionARCS" parent="Camera2D/TechTree/TopLeft/Speed" unique_id=1820096137 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-224, -64)
 NAME = "Combustion ARCS"
 DESCRIPTION = "Acceleration is further increased by 2 u/s².
@@ -1028,9 +835,9 @@ Max speed is increased by 1 u/s (x1.25)."
 INTERNAL_NAME = "Stage0"
 SPRITE = ExtResource("14_ddjc3")
 PARENT_UPGRADE = NodePath("../AdvancedRCS")
-Cost = SubResource("Resource_daqij")
+Cost = SubResource("Resource_rjesg")
 
-[node name="IonDrive" parent="Camera2D/TechTree/TopLeft/Speed" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="IonDrive" parent="Camera2D/TechTree/TopLeft/Speed" unique_id=1091838575 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-288, -64)
 NAME = "Ion Engine"
 DESCRIPTION = "Increases max speed by 16 u/s.
@@ -1038,9 +845,9 @@ Decreases acceleration by 1 u/s²."
 INTERNAL_NAME = "IonDrive"
 SPRITE = ExtResource("22_lnnfh")
 PARENT_UPGRADE = NodePath("../CombustionARCS")
-Cost = SubResource("Resource_xxs1w")
+Cost = SubResource("Resource_48ygj")
 
-[node name="Overcharge" parent="Camera2D/TechTree/TopLeft/Speed" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Overcharge" parent="Camera2D/TechTree/TopLeft/Speed" unique_id=2126999485 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-416, -176)
 NAME = "Overcharge"
 DESCRIPTION = "Max speed is increased by 1 unit per 5
@@ -1050,20 +857,20 @@ maximum."
 INTERNAL_NAME = "Overcharge"
 SPRITE = ExtResource("19_pp0li")
 PARENT_UPGRADE = NodePath("../../Power/Overclocking")
-Cost = SubResource("Resource_yy566")
+Cost = SubResource("Resource_vnuel")
 
-[node name="Accel" type="Node2D" parent="Camera2D/TechTree/TopLeft"]
+[node name="Accel" type="Node2D" parent="Camera2D/TechTree/TopLeft" unique_id=526194169]
 
-[node name="LinearDrive" parent="Camera2D/TechTree/TopLeft/Accel" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="LinearDrive" parent="Camera2D/TechTree/TopLeft/Accel" unique_id=850487561 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-256, -192)
 NAME = "Linear Drive"
 DESCRIPTION = "Significantly reduces drifting."
 INTERNAL_NAME = "LinearDrive"
 SPRITE = ExtResource("23_yvg6k")
 PARENT_UPGRADE = NodePath("../../Power/Idling")
-Cost = SubResource("Resource_2htjq")
+Cost = SubResource("Resource_raah3")
 
-[node name="GimbalDrive" parent="Camera2D/TechTree/TopLeft/Accel" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="GimbalDrive" parent="Camera2D/TechTree/TopLeft/Accel" unique_id=1986646095 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-320, -192)
 NAME = "Gimbal Drive"
 DESCRIPTION = "Maintains speed through turns.
@@ -1071,9 +878,9 @@ Speed is still not retained from 180's."
 INTERNAL_NAME = "GimbalDrive"
 SPRITE = ExtResource("24_6huye")
 PARENT_UPGRADE = NodePath("../LinearDrive")
-Cost = SubResource("Resource_54xce")
+Cost = SubResource("Resource_sr860")
 
-[node name="BlackHoleDrive" parent="Camera2D/TechTree/TopLeft/Accel" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="BlackHoleDrive" parent="Camera2D/TechTree/TopLeft/Accel" unique_id=1959520240 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-368, -256)
 NAME = "Gravity Well"
 DESCRIPTION = "Doubles power of Linear Drive and Gimbal Drive and
@@ -1081,11 +888,11 @@ doubles acceleration of ship thrusters."
 INTERNAL_NAME = "GravityWell"
 SPRITE = ExtResource("25_12ib6")
 PARENT_UPGRADE = NodePath("../GimbalDrive")
-Cost = SubResource("Resource_8h8fd")
+Cost = SubResource("Resource_sbjeq")
 
-[node name="Power" type="Node2D" parent="Camera2D/TechTree/TopLeft"]
+[node name="Power" type="Node2D" parent="Camera2D/TechTree/TopLeft" unique_id=962892472]
 
-[node name="Overclocking" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Overclocking" parent="Camera2D/TechTree/TopLeft/Power" unique_id=617400939 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-352, -128)
 NAME = "Overclocking"
 DESCRIPTION = "The closer you get to max speed, the
@@ -1093,9 +900,9 @@ slower energy drains."
 INTERNAL_NAME = "Overclocking"
 SPRITE = ExtResource("20_2ccpa")
 PARENT_UPGRADE = NodePath("../../Speed/Stage2")
-Cost = SubResource("Resource_hbo26")
+Cost = SubResource("Resource_yhinj")
 
-[node name="ShipBattery" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ShipBattery" parent="Camera2D/TechTree/TopLeft/Power" unique_id=155418905 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-128, -96)
 NAME = "On-Board Battery"
 DESCRIPTION = "Start every run with an additonal energy."
@@ -1103,9 +910,9 @@ INTERNAL_NAME = "ShipBattery"
 SPRITE = ExtResource("13_rcs7n")
 PARENT_UPGRADE = NodePath("../../RCSThrust")
 MAX_LEVEL = 3
-Cost = SubResource("Resource_unk4j")
+Cost = SubResource("Resource_m2phe")
 
-[node name="Solar" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Solar" parent="Camera2D/TechTree/TopLeft/Power" unique_id=1733626128 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-64, -224)
 NAME = "Solar Cell"
 DESCRIPTION = "Reduces energy drain by 30% while
@@ -1115,18 +922,18 @@ slower than usual."
 INTERNAL_NAME = "SolarPanel"
 SPRITE = ExtResource("19_u4yan")
 PARENT_UPGRADE = NodePath("../RTG")
-Cost = SubResource("Resource_msins")
+Cost = SubResource("Resource_vikw6")
 
-[node name="Idling" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Idling" parent="Camera2D/TechTree/TopLeft/Power" unique_id=1608987718 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-192, -128)
 NAME = "Idle Process"
 DESCRIPTION = "The slower you go, the slower energy drains."
 INTERNAL_NAME = "Idling"
 SPRITE = ExtResource("21_wec62")
 PARENT_UPGRADE = NodePath("../ShipBattery")
-Cost = SubResource("Resource_148e4")
+Cost = SubResource("Resource_trfhw")
 
-[node name="RTG" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="RTG" parent="Camera2D/TechTree/TopLeft/Power" unique_id=1397859369 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-64, -160)
 NAME = "Radioisotope Thermoelectric Generator"
 DESCRIPTION = "Every 8 seconds, gain 1 energy.
@@ -1135,9 +942,9 @@ slower than usual."
 INTERNAL_NAME = "RTG"
 SPRITE = ExtResource("29_y2n1i")
 PARENT_UPGRADE = NodePath("../ShipBattery")
-Cost = SubResource("Resource_y8gh4")
+Cost = SubResource("Resource_5kiyi")
 
-[node name="Calibration" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Calibration" parent="Camera2D/TechTree/TopLeft/Power" unique_id=1865860337 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-192, -192)
 NAME = "Calibration"
 DESCRIPTION = "Acceleration is increased by 1 unit per
@@ -1147,9 +954,9 @@ slower than usual."
 INTERNAL_NAME = "Calibration"
 SPRITE = ExtResource("28_eud44")
 PARENT_UPGRADE = NodePath("../Idling")
-Cost = SubResource("Resource_6e1p1")
+Cost = SubResource("Resource_s6wpc")
 
-[node name="TrophyEnergy" parent="Camera2D/TechTree/TopLeft/Power" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="TrophyEnergy" parent="Camera2D/TechTree/TopLeft/Power" unique_id=63722115 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-128, -160)
 NAME = "Solid State Cells"
 DESCRIPTION = "Quarters energy drain scaling.
@@ -1161,7 +968,7 @@ PARENT_UPGRADE = NodePath("../ShipBattery")
 REQUIRED_DATA = Array[String](["TrophyEnergyUnlocked"])
 Cost = SubResource("Resource_3wbvv")
 
-[node name="MovementMode" parent="Camera2D/TechTree/TopLeft" node_paths=PackedStringArray("PARENT_UPGRADE", "INVERSE_DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="MovementMode" parent="Camera2D/TechTree/TopLeft" unique_id=935813231 node_paths=PackedStringArray("PARENT_UPGRADE", "INVERSE_DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-112, -32)
 NAME = "Movement Relative to Ship"
 DESCRIPTION = "If on, rotating will move the digital cursor about the ship.
@@ -1176,9 +983,9 @@ REQUIRE_MAX_PARENT = true
 HIDE_WITHOUT_PARENT = true
 INVERSE_DEPENDENT_UPGRADES = [NodePath("../CameraMode")]
 PRE_BOUGHT = true
-Cost = SubResource("Resource_gjcie")
+Cost = SubResource("Resource_tveah")
 
-[node name="CameraMode" parent="Camera2D/TechTree/TopLeft" node_paths=PackedStringArray("INCLUDE_UPGRADES", "INVERSE_DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="CameraMode" parent="Camera2D/TechTree/TopLeft" unique_id=669859638 node_paths=PackedStringArray("INCLUDE_UPGRADES", "INVERSE_DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(0, -64)
 NAME = "Camera Relative to World"
 DESCRIPTION = "If on, the camera will not rotate.
@@ -1190,20 +997,20 @@ REQUIRE_MAX_PARENT = true
 INCLUDE_UPGRADES = [NodePath("../MovementMode")]
 INVERSE_DEPENDENT_UPGRADES = [NodePath("../MovementMode")]
 PRE_BOUGHT = true
-Cost = SubResource("Resource_y2qk2")
+Cost = SubResource("Resource_mnmjn")
 
-[node name="Dish" parent="Camera2D/TechTree/TopLeft" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Dish" parent="Camera2D/TechTree/TopLeft" unique_id=1449959151 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-64, -96)
 NAME = "Asteroid Radar"
 DESCRIPTION = "Shows all asteroids in a 48 unit radius."
 INTERNAL_NAME = "Dish"
 SPRITE = ExtResource("21_5xmpu")
 PARENT_UPGRADE = NodePath("../RCSThrust")
-Cost = SubResource("Resource_d2k57")
+Cost = SubResource("Resource_xun3a")
 
-[node name="TopRight" type="Node2D" parent="Camera2D/TechTree"]
+[node name="TopRight" type="Node2D" parent="Camera2D/TechTree" unique_id=611763303]
 
-[node name="ResourceHook" parent="Camera2D/TechTree/TopRight" instance=ExtResource("4_r883k")]
+[node name="ResourceHook" parent="Camera2D/TechTree/TopRight" unique_id=848448322 instance=ExtResource("4_r883k")]
 position = Vector2(64, -32)
 NAME = "Resource Hook"
 DESCRIPTION = "Hooks in materials within 2 units.
@@ -1212,9 +1019,9 @@ Retracts at 1u/s."
 INTERNAL_NAME = "Manipulator"
 SPRITE = ExtResource("8_7rt47")
 PRE_BOUGHT = true
-Cost = SubResource("Resource_0idft")
+Cost = SubResource("Resource_twy51")
 
-[node name="LongResourceHook" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="LongResourceHook" parent="Camera2D/TechTree/TopRight" unique_id=319185472 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(128, -96)
 NAME = "Extra Spoolage"
 DESCRIPTION = "Increases range of hook by +0.5u."
@@ -1222,9 +1029,9 @@ INTERNAL_NAME = "BigSpool"
 SPRITE = ExtResource("9_palqs")
 PARENT_UPGRADE = NodePath("../ResourceHook")
 MAX_LEVEL = 4
-Cost = SubResource("Resource_ruk6o")
+Cost = SubResource("Resource_3fyos")
 
-[node name="HookPropel" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="HookPropel" parent="Camera2D/TechTree/TopRight" unique_id=1225381704 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(128, -32)
 NAME = "Compact Propellant"
 DESCRIPTION = "Increases extension speed by +2u/s."
@@ -1232,9 +1039,9 @@ INTERNAL_NAME = "HookPropel"
 SPRITE = ExtResource("10_hm2a6")
 PARENT_UPGRADE = NodePath("../ResourceHook")
 MAX_LEVEL = 3
-Cost = SubResource("Resource_iqxgi")
+Cost = SubResource("Resource_houdw")
 
-[node name="RapidWinch" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="RapidWinch" parent="Camera2D/TechTree/TopRight" unique_id=1833005236 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(64, -96)
 NAME = "Rapid Winch"
 DESCRIPTION = "Increases retraction speed by +2u/s"
@@ -1242,9 +1049,9 @@ INTERNAL_NAME = "RapidWinch"
 SPRITE = ExtResource("11_l2t6d")
 PARENT_UPGRADE = NodePath("../ResourceHook")
 MAX_LEVEL = 2
-Cost = SubResource("Resource_bjsy7")
+Cost = SubResource("Resource_riovi")
 
-[node name="Magnet" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Magnet" parent="Camera2D/TechTree/TopRight" unique_id=1294378801 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(192, -160)
 NAME = "Electromagnet"
 DESCRIPTION = "The ship now has an electromagnet that attempts to
@@ -1258,9 +1065,9 @@ INTERNAL_NAME = "Magnet"
 SPRITE = ExtResource("14_82eng")
 PARENT_UPGRADE = NodePath("../LongResourceHook")
 REQUIRE_MAX_PARENT = true
-Cost = SubResource("Resource_w1q67")
+Cost = SubResource("Resource_0k6o1")
 
-[node name="StasisBay" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="StasisBay" parent="Camera2D/TechTree/TopRight" unique_id=2073057596 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(160, -224)
 NAME = "Stasis Bay"
 DESCRIPTION = "Applies a constant stabilizing force to
@@ -1269,9 +1076,9 @@ Halves the magnet's repulsion to resources."
 INTERNAL_NAME = "StasisBay"
 SPRITE = ExtResource("25_6kat8")
 PARENT_UPGRADE = NodePath("../Magnet")
-Cost = SubResource("Resource_d7mx3")
+Cost = SubResource("Resource_tcarb")
 
-[node name="TractorBay" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="TractorBay" parent="Camera2D/TechTree/TopRight" unique_id=1242597571 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(160, -288)
 NAME = "Tractor Bay"
 DESCRIPTION = "All resources in the stasis bay are attracted
@@ -1281,9 +1088,9 @@ resources in any way."
 INTERNAL_NAME = "TractorBay"
 SPRITE = ExtResource("26_weqmt")
 PARENT_UPGRADE = NodePath("../StasisBay")
-Cost = SubResource("Resource_lo3s5")
+Cost = SubResource("Resource_4krp8")
 
-[node name="MiningLaser" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="MiningLaser" parent="Camera2D/TechTree/TopRight" unique_id=629548671 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(64, -160)
 NAME = "Precision Prospector"
 DESCRIPTION = "The needle laser can now bite off resources from asteroids.
@@ -1293,9 +1100,9 @@ SPRITE = ExtResource("18_j10x7")
 PARENT_UPGRADE = NodePath("../../BottomLeft/Laser/PhotonCannon")
 SHOW_PARENT_LINE = false
 HIDE_WITHOUT_PARENT = true
-Cost = SubResource("Resource_yighi")
+Cost = SubResource("Resource_dtxrv")
 
-[node name="TractorNeedle" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="TractorNeedle" parent="Camera2D/TechTree/TopRight" unique_id=24107937 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(64, -224)
 NAME = "Attractor Beam"
 DESCRIPTION = "The needle laser can now target and attract resources,
@@ -1305,9 +1112,9 @@ Mining speed is multiplied by 120%."
 INTERNAL_NAME = "TractorNeedle"
 SPRITE = ExtResource("23_pbsqd")
 PARENT_UPGRADE = NodePath("../MiningLaser")
-Cost = SubResource("Resource_lfgh2")
+Cost = SubResource("Resource_nh5bq")
 
-[node name="TractorBeam" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="TractorBeam" parent="Camera2D/TechTree/TopRight" unique_id=1783696019 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(64, -288)
 NAME = "Juniper Beam"
 DESCRIPTION = "The needle laser applies a resistance to
@@ -1317,18 +1124,18 @@ Mining speed is multiplied by 120%."
 INTERNAL_NAME = "BetterTractorNeedle"
 SPRITE = ExtResource("35_3wp7d")
 PARENT_UPGRADE = NodePath("../TractorNeedle")
-Cost = SubResource("Resource_fd43s")
+Cost = SubResource("Resource_3kq0x")
 
-[node name="BiggerCoils" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="BiggerCoils" parent="Camera2D/TechTree/TopRight" unique_id=24444226 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(256, -160)
 NAME = "Bigger Coils"
 DESCRIPTION = "Increases range by +1 unit."
 INTERNAL_NAME = "BiggerCoil"
 SPRITE = ExtResource("36_bvntg")
 PARENT_UPGRADE = NodePath("../Magnet")
-Cost = SubResource("Resource_oudbb")
+Cost = SubResource("Resource_r3e6c")
 
-[node name="StrongerCoil" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="StrongerCoil" parent="Camera2D/TechTree/TopRight" unique_id=1788404157 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(224, -224)
 NAME = "Fine Wire"
 DESCRIPTION = "Doubles the force behind the magnet and
@@ -1336,9 +1143,9 @@ related functions."
 INTERNAL_NAME = "StrongerCoil"
 SPRITE = ExtResource("37_lkxls")
 PARENT_UPGRADE = NodePath("../Magnet")
-Cost = SubResource("Resource_4su56")
+Cost = SubResource("Resource_ygwhy")
 
-[node name="Radar" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Radar" parent="Camera2D/TechTree/TopRight" unique_id=334378941 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(128, -160)
 NAME = "Resource Radar"
 DESCRIPTION = "Shows all resources in a 48 unit radius."
@@ -1346,9 +1153,9 @@ INTERNAL_NAME = "Radar"
 SPRITE = ExtResource("37_52wf2")
 PARENT_UPGRADE = NodePath("../LongResourceHook")
 REQUIRE_MAX_PARENT = true
-Cost = SubResource("Resource_lid5j")
+Cost = SubResource("Resource_fvrha")
 
-[node name="ResourceMonitor" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ResourceMonitor" parent="Camera2D/TechTree/TopRight" unique_id=1307035812 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(192, -96)
 NAME = "Inventory Monitor"
 DESCRIPTION = "Displays the hangar's resources in-run.
@@ -1356,9 +1163,9 @@ Displays the current run's obtained resources."
 INTERNAL_NAME = "ResourceMonitor"
 SPRITE = ExtResource("61_1lmmb")
 PARENT_UPGRADE = NodePath("../LongResourceHook")
-Cost = SubResource("Resource_kk1ec")
+Cost = SubResource("Resource_wefnk")
 
-[node name="ResourceChangelog" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ResourceChangelog" parent="Camera2D/TechTree/TopRight" unique_id=381522922 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(192, -32)
 NAME = "Inventory Audit"
 DESCRIPTION = "Displays recent resource actions,
@@ -1366,9 +1173,9 @@ and the source of such action."
 INTERNAL_NAME = "ResourceChangelog"
 SPRITE = ExtResource("60_4i2hb")
 PARENT_UPGRADE = NodePath("../ResourceMonitor")
-Cost = SubResource("Resource_15g7d")
+Cost = SubResource("Resource_hbp3s")
 
-[node name="BiggerBay" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="BiggerBay" parent="Camera2D/TechTree/TopRight" unique_id=1181626804 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(256, -96)
 NAME = "Bigger Bay"
 DESCRIPTION = "Increases maximum bay resources from
@@ -1376,20 +1183,20 @@ DESCRIPTION = "Increases maximum bay resources from
 INTERNAL_NAME = "BiggerBay"
 SPRITE = ExtResource("47_2jjq7")
 PARENT_UPGRADE = NodePath("../ResourceMonitor")
-Cost = SubResource("Resource_1t1pc")
+Cost = SubResource("Resource_82cda")
 
-[node name="BERTHA" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(320, -128)
+[node name="BERTHA" parent="Camera2D/TechTree/TopRight" unique_id=1423291043 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+position = Vector2(320, -96)
 NAME = "B.E.R.T.H.A."
 DESCRIPTION = "Further increases maximum bay resources
 by +30."
 INTERNAL_NAME = "BERTHA"
 SPRITE = ExtResource("48_h3qmq")
 PARENT_UPGRADE = NodePath("../BiggerBay")
-Cost = SubResource("Resource_qbfjt")
+Cost = SubResource("Resource_4d7sx")
 
-[node name="SplitBay" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(320, -24)
+[node name="SplitBay" parent="Camera2D/TechTree/TopRight" unique_id=1355260685 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+position = Vector2(288, -32)
 NAME = "Compartmentalization"
 DESCRIPTION = "All resources can individually reach the cap.
 The cap is halved; total storage is
@@ -1397,10 +1204,10 @@ effectively doubled."
 INTERNAL_NAME = "SplitBay"
 SPRITE = ExtResource("49_05lkl")
 PARENT_UPGRADE = NodePath("../BiggerBay")
-Cost = SubResource("Resource_5sb37")
+Cost = SubResource("Resource_ma44v")
 
-[node name="MassDriver" parent="Camera2D/TechTree/TopRight" node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(384, -80)
+[node name="MassDriver" parent="Camera2D/TechTree/TopRight" unique_id=1208692867 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
+position = Vector2(352, -32)
 NAME = "Mass Driver"
 DESCRIPTION = "Every 20 seconds, sends a package to
 the station containing up to a fourth of
@@ -1409,13 +1216,13 @@ INTERNAL_NAME = "MassDriver"
 SPRITE = ExtResource("50_emct2")
 PARENT_UPGRADE = NodePath("../SplitBay")
 REQUIRED_UPGRADES = [NodePath("../../BottomRight/Station")]
-Cost = SubResource("Resource_qlukr")
+Cost = SubResource("Resource_errl6")
 
-[node name="BottomLeft" type="Node2D" parent="Camera2D/TechTree"]
+[node name="BottomLeft" type="Node2D" parent="Camera2D/TechTree" unique_id=1071627828]
 
-[node name="Laser" type="Node2D" parent="Camera2D/TechTree/BottomLeft"]
+[node name="Laser" type="Node2D" parent="Camera2D/TechTree/BottomLeft" unique_id=1814384501]
 
-[node name="PhotonCannon" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="PhotonCannon" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1092357686 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-160, 96)
 NAME = "Needle Laser"
 DESCRIPTION = "Okay for asteroid persuasion, but not much else.
@@ -1424,9 +1231,9 @@ Range: 8 units."
 INTERNAL_NAME = "Laser"
 SPRITE = ExtResource("14_i2e82")
 PARENT_UPGRADE = NodePath("../../BluntRes")
-Cost = SubResource("Resource_cber5")
+Cost = SubResource("Resource_c61pu")
 
-[node name="AutoPhoton" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="AutoPhoton" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=190676344 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-224, 96)
 NAME = "LiDAR Auto-Targetting"
 DESCRIPTION = "Automatically aims and fires the needle laser at the
@@ -1434,18 +1241,18 @@ nearest applicable object in range."
 INTERNAL_NAME = "AutoPhoton"
 SPRITE = ExtResource("15_vtpn8")
 PARENT_UPGRADE = NodePath("../PhotonCannon")
-Cost = SubResource("Resource_vsrkx")
+Cost = SubResource("Resource_7y1sd")
 
-[node name="HeavyLaser" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="HeavyLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1703618212 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-96, 160)
 NAME = "Heavy-Duty Laser"
 DESCRIPTION = "Triples the knockback effects of the needle laser."
 INTERNAL_NAME = "HeavyLaser"
 SPRITE = ExtResource("16_2gfpv")
 PARENT_UPGRADE = NodePath("../PhotonCannon")
-Cost = SubResource("Resource_pmmu6")
+Cost = SubResource("Resource_nfwj4")
 
-[node name="DoubleLaser" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="DoubleLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1193890122 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-224, 160)
 NAME = "Akimbo"
 DESCRIPTION = "Double the lasers, double the power!
@@ -1453,9 +1260,9 @@ The second laser aims at the farthest object."
 INTERNAL_NAME = "TwoLaser"
 SPRITE = ExtResource("17_06lla")
 PARENT_UPGRADE = NodePath("../AutoPhoton")
-Cost = SubResource("Resource_7kw8l")
+Cost = SubResource("Resource_btb2h")
 
-[node name="LaserArray" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="LaserArray" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=736046153 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-224, 224)
 NAME = "Laser Array"
 DESCRIPTION = "Refracts 2 lasers into 4!
@@ -1466,9 +1273,9 @@ Mining Speed: 4x60%"
 INTERNAL_NAME = "LaserArray"
 SPRITE = ExtResource("24_hjrx4")
 PARENT_UPGRADE = NodePath("../DoubleLaser")
-Cost = SubResource("Resource_fiaa4")
+Cost = SubResource("Resource_h71cb")
 
-[node name="StrongLaser" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="StrongLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1345508007 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-96, 224)
 NAME = "Military-Grade Laser"
 DESCRIPTION = "Quadruples the damage output.
@@ -1477,9 +1284,9 @@ Reduces range by 2 units."
 INTERNAL_NAME = "StrongLaser"
 SPRITE = ExtResource("26_jgp56")
 PARENT_UPGRADE = NodePath("../HeavyLaser")
-Cost = SubResource("Resource_tyodo")
+Cost = SubResource("Resource_6b85q")
 
-[node name="SpareBattery" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="SpareBattery" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1379785243 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-288, 96)
 NAME = "Spare Battery"
 DESCRIPTION = "Increases laser range by +1 unit."
@@ -1487,9 +1294,9 @@ INTERNAL_NAME = "SpareBattery"
 SPRITE = ExtResource("28_2f4oq")
 PARENT_UPGRADE = NodePath("../AutoPhoton")
 MAX_LEVEL = 2
-Cost = SubResource("Resource_4ho7x")
+Cost = SubResource("Resource_8465h")
 
-[node name="Artemis" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Artemis" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=14269225 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-160, 224)
 NAME = "Artemis"
 DESCRIPTION = "Doubles the knockback of the laser.
@@ -1500,36 +1307,29 @@ Increases range by 2 units per laser discarded.
 Increases mining speed by 80% per laser discarded.
 Increases damage by 80% per laser discarded.
 Increases knockback by 80% per laser discarded.
-Negates reductive modifiers of Laser Array.
-See Apollo for compatibility effects."
+Negates reductive modifiers of Laser Array."
 INTERNAL_NAME = "Artemis"
 SPRITE = ExtResource("41_f8evi")
 PARENT_UPGRADE = NodePath("../DoubleLaser")
 HIDE_WITHOUT_PARENT = true
-Cost = SubResource("Resource_8c7rl")
+Cost = SubResource("Resource_ynw4o")
 
-[node name="Apollo" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="Apollo" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=928345645 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-288, 224)
 NAME = "Apollo"
 DESCRIPTION = "Replaces lasers with an area of effect.
 Reduces range by 3u.
 Starts at 60% efficiency per beam, but splits
 effect between all objects in the area.
-Negates reductive modifiers of Laser Array.
-When combined with Artemis:
-Inherits 60% of Artemis' strength rather
-than 60% of normal strength.
-This weakens efficiency overall, as there's
-only one beam.
-Range grows with Artemis."
+Negates reductive modifiers of Laser Array."
 INTERNAL_NAME = "Apollo"
 SPRITE = ExtResource("34_o3wij")
 PARENT_UPGRADE = NodePath("../DoubleLaser")
 REQUIRED_UPGRADES = [NodePath("../../../TopRight/Magnet")]
 HIDE_WITHOUT_PARENT = true
-Cost = SubResource("Resource_uuedo")
+Cost = SubResource("Resource_c8c21")
 
-[node name="ExtraLaser" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ExtraLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=205462012 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-224, 288)
 NAME = "Godrays"
 DESCRIPTION = "+1 laser.
@@ -1541,9 +1341,9 @@ INTERNAL_NAME = "ExtraLaser"
 SPRITE = ExtResource("43_hkvbo")
 PARENT_UPGRADE = NodePath("../LaserArray")
 MAX_LEVEL = 4
-Cost = SubResource("Resource_q1x2r")
+Cost = SubResource("Resource_dgs0t")
 
-[node name="CursorOverride" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE", "DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="CursorOverride" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1919093022 node_paths=PackedStringArray("PARENT_UPGRADE", "DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-224, 48)
 NAME = "Cursor Override"
 DESCRIPTION = "If on, the laser can be taken control of by holding LMB.
@@ -1555,9 +1355,9 @@ SHOW_PARENT_LINE = false
 HIDE_WITHOUT_PARENT = true
 DEPENDENT_UPGRADES = [NodePath("../FocusFire")]
 PRE_BOUGHT = true
-Cost = SubResource("Resource_tp4ul")
+Cost = SubResource("Resource_b0qw6")
 
-[node name="FocusFire" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE", "INCLUDE_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="FocusFire" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1823743477 node_paths=PackedStringArray("PARENT_UPGRADE", "INCLUDE_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-176, 48)
 NAME = "Focus Fire"
 DESCRIPTION = "When manually controlling the laser, if
@@ -1575,9 +1375,9 @@ SHOW_PARENT_LINE = false
 HIDE_WITHOUT_PARENT = true
 INCLUDE_UPGRADES = [NodePath("../CursorOverride")]
 PRE_BOUGHT = true
-Cost = SubResource("Resource_irfwe")
+Cost = SubResource("Resource_mtpwj")
 
-[node name="PriorityResource" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="PriorityResource" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1475335120 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-272, 48)
 NAME = "Prioritize Resources"
 DESCRIPTION = "If there's a resource in range, then the
@@ -1590,9 +1390,9 @@ REQUIRED_UPGRADES = [NodePath("../AutoPhoton")]
 HIDE_WITHOUT_PARENT = true
 PRE_BOUGHT = true
 START_ENABLED = false
-Cost = SubResource("Resource_54sj4")
+Cost = SubResource("Resource_bwu7r")
 
-[node name="ArtemisSetting" parent="Camera2D/TechTree/BottomLeft/Laser" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ArtemisSetting" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=338858807 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-160, 272)
 NAME = "ARTEMIS SETTING"
 DESCRIPTION = "ARTEMIS SETTING DESCRIPTION"
@@ -1628,11 +1428,11 @@ no effect if Artemis is disabled.", "Targets the most rapidly diverging
 object.
 Remember: target priority has
 no effect if Artemis is disabled."])
-Cost = SubResource("Resource_r1s7n")
+Cost = SubResource("Resource_3icrg")
 
-[node name="Shield" type="Node2D" parent="Camera2D/TechTree/BottomLeft"]
+[node name="Shield" type="Node2D" parent="Camera2D/TechTree/BottomLeft" unique_id=2137354476]
 
-[node name="EnergyShield" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="EnergyShield" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=1112825199 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-352, 96)
 NAME = "Shield Projector"
 DESCRIPTION = "When asteroids enter an area within 1.5
@@ -1644,9 +1444,9 @@ INTERNAL_NAME = "EnergyShield"
 SPRITE = ExtResource("32_8q8er")
 PARENT_UPGRADE = NodePath("../../Laser/SpareBattery")
 REQUIRE_MAX_PARENT = true
-Cost = SubResource("Resource_u04gs")
+Cost = SubResource("Resource_1s2c7")
 
-[node name="BackupPower" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="BackupPower" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=357666669 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-416, 64)
 NAME = "Backup Power"
 DESCRIPTION = "The shield first draws from a dedicated backup
@@ -1654,9 +1454,9 @@ power reserve, for 15 extra energy."
 INTERNAL_NAME = "BackupShield"
 SPRITE = ExtResource("33_4v4tu")
 PARENT_UPGRADE = NodePath("../EnergyShield")
-Cost = SubResource("Resource_7lodx")
+Cost = SubResource("Resource_kjgy2")
 
-[node name="ChargedShield" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ChargedShield" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=393879306 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-416, 128)
 NAME = "Charged Shield"
 DESCRIPTION = "Deflected bodies take 25% of their max health
@@ -1665,9 +1465,9 @@ as damage, but deflections take an additional
 INTERNAL_NAME = "ChargedShield"
 SPRITE = ExtResource("34_h0tj1")
 PARENT_UPGRADE = NodePath("../EnergyShield")
-Cost = SubResource("Resource_lf1nv")
+Cost = SubResource("Resource_3acin")
 
-[node name="Fuse" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Fuse" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=420838662 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-480, 64)
 NAME = "Industrial Fuse"
 DESCRIPTION = "The energy consumed by the shield is capped at
@@ -1676,9 +1476,9 @@ INTERNAL_NAME = "Fuse"
 SPRITE = ExtResource("42_whiub")
 PARENT_UPGRADE = NodePath("../BackupPower")
 MAX_LEVEL = 3
-Cost = SubResource("Resource_ndgfn")
+Cost = SubResource("Resource_7m4g1")
 
-[node name="ReverseCharger" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ReverseCharger" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=234971209 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-544, 64)
 NAME = "Alternating Charger"
 DESCRIPTION = "If Solar Cell is active, the backup battery
@@ -1689,9 +1489,9 @@ backup power is rapidly converted in a
 INTERNAL_NAME = "ReverseCharger"
 SPRITE = ExtResource("43_qb64a")
 PARENT_UPGRADE = NodePath("../Fuse")
-Cost = SubResource("Resource_hk1ki")
+Cost = SubResource("Resource_655yx")
 
-[node name="Tesla" parent="Camera2D/TechTree/BottomLeft/Shield" node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
+[node name="Tesla" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=1127779532 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
 position = Vector2(-480, 128)
 NAME = "Plasma Bubble"
 DESCRIPTION = "Zaps and repulses threats for 5% of
@@ -1702,39 +1502,39 @@ SPRITE = ExtResource("60_tyfau")
 PARENT_UPGRADE = NodePath("../ChargedShield")
 SHOW_PARENT_LINE = false
 REQUIRED_UPGRADES = [NodePath("../../../TopRight/Magnet")]
-Cost = SubResource("Resource_j08se")
+Cost = SubResource("Resource_j1ffx")
 
-[node name="AbrResistance" parent="Camera2D/TechTree/BottomLeft" instance=ExtResource("4_r883k")]
+[node name="AbrResistance" parent="Camera2D/TechTree/BottomLeft" unique_id=683415639 instance=ExtResource("4_r883k")]
 position = Vector2(-32, 32)
 NAME = "Abrasive-Resistant Hull"
 DESCRIPTION = "Damage taken from opposing rotation is halved."
 INTERNAL_NAME = "AbrResistance"
 SPRITE = ExtResource("12_sjd7r")
-Cost = SubResource("Resource_7f0nr")
+Cost = SubResource("Resource_eqrj3")
 
-[node name="BluntRes" parent="Camera2D/TechTree/BottomLeft" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="BluntRes" parent="Camera2D/TechTree/BottomLeft" unique_id=489065468 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-96, 32)
 NAME = "Impact-Resistant Hull"
 DESCRIPTION = "Damage taken from opposing motion is halved."
 INTERNAL_NAME = "BluntRes"
 SPRITE = ExtResource("13_h35e1")
 PARENT_UPGRADE = NodePath("../AbrResistance")
-Cost = SubResource("Resource_it780")
+Cost = SubResource("Resource_kqavw")
 
-[node name="BottomRight" type="Node2D" parent="Camera2D/TechTree"]
+[node name="BottomRight" type="Node2D" parent="Camera2D/TechTree" unique_id=1007840538]
 
-[node name="LookAhead" parent="Camera2D/TechTree/BottomRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="LookAhead" parent="Camera2D/TechTree/BottomRight" unique_id=421559528 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(96, 32)
 NAME = "Research Network"
 DESCRIPTION = "Increases look-ahead by 1."
 INTERNAL_NAME = "LookAhead"
 SPRITE = ExtResource("25_8ow2g")
 PARENT_UPGRADE = NodePath("../StatusMonitor")
-Cost = SubResource("Resource_ewipx")
+Cost = SubResource("Resource_sfo3n")
 
-[node name="Farming" type="Node2D" parent="Camera2D/TechTree/BottomRight"]
+[node name="Farming" type="Node2D" parent="Camera2D/TechTree/BottomRight" unique_id=1568117035]
 
-[node name="CoreAssembler" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="CoreAssembler" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1480910303 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(160, 47)
 NAME = "Core Assembler"
 DESCRIPTION = "Every 3 minutes spent in a run assembles
@@ -1742,9 +1542,9 @@ a core."
 INTERNAL_NAME = "CoreAssembler"
 SPRITE = ExtResource("39_25wo3")
 PARENT_UPGRADE = NodePath("../../LookAhead")
-Cost = SubResource("Resource_dfjfp")
+Cost = SubResource("Resource_cves1")
 
-[node name="Hydroponics" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Hydroponics" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1656566394 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(208, 96)
 NAME = "Hydroponics Pod"
 DESCRIPTION = "Every 7 seconds in a run grows an organic nearby,
@@ -1752,9 +1552,9 @@ at the cost of 0.25 energy."
 INTERNAL_NAME = "Farm"
 SPRITE = ExtResource("49_ygbwp")
 PARENT_UPGRADE = NodePath("../CoreAssembler")
-Cost = SubResource("Resource_ukqjc")
+Cost = SubResource("Resource_bvmbr")
 
-[node name="Furnace" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Furnace" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=775873434 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(160, 160)
 NAME = "Furnace"
 DESCRIPTION = "Every other organic collected
@@ -1762,9 +1562,9 @@ is burned for 1 energy."
 INTERNAL_NAME = "Combustor"
 SPRITE = ExtResource("53_hxchu")
 PARENT_UPGRADE = NodePath("../Hydroponics")
-Cost = SubResource("Resource_l28ra")
+Cost = SubResource("Resource_hl7dg")
 
-[node name="Composter" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Composter" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1630512920 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(224, 160)
 NAME = "Composter"
 DESCRIPTION = "Every other synthetic collected is converted into
@@ -1772,9 +1572,9 @@ an organic."
 INTERNAL_NAME = "Composter"
 SPRITE = ExtResource("54_lrwy8")
 PARENT_UPGRADE = NodePath("../Hydroponics")
-Cost = SubResource("Resource_vk4mf")
+Cost = SubResource("Resource_u0esc")
 
-[node name="Recycler" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Recycler" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1886106384 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(288, 160)
 NAME = "Recycler"
 DESCRIPTION = "Every 4th resource collected is converted
@@ -1784,9 +1584,9 @@ Ignores cores."
 INTERNAL_NAME = "Recycler"
 SPRITE = ExtResource("58_dxmc4")
 PARENT_UPGRADE = NodePath("../Composter")
-Cost = SubResource("Resource_k56g5")
+Cost = SubResource("Resource_to8ex")
 
-[node name="Upcycler" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Upcycler" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=401486757 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(352, 160)
 NAME = "Upcycler"
 DESCRIPTION = "Every 7th resource collected also collects
@@ -1797,9 +1597,9 @@ resource into a core."
 INTERNAL_NAME = "Upcycler"
 SPRITE = ExtResource("59_vay1v")
 PARENT_UPGRADE = NodePath("../Recycler")
-Cost = SubResource("Resource_4e528")
+Cost = SubResource("Resource_vww7c")
 
-[node name="Dynamo" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Dynamo" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=704759236 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(96, 192)
 NAME = "Dynamo"
 DESCRIPTION = "Every resource collected grants energy
@@ -1808,9 +1608,9 @@ the ship."
 INTERNAL_NAME = "Dynamo"
 SPRITE = ExtResource("60_l6rli")
 PARENT_UPGRADE = NodePath("../Furnace")
-Cost = SubResource("Resource_710cu")
+Cost = SubResource("Resource_m1yyx")
 
-[node name="Kiln" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Kiln" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=2084534426 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(160, 224)
 NAME = "Kiln"
 DESCRIPTION = "Every other metal collected is converted into
@@ -1818,9 +1618,9 @@ a ceramic."
 INTERNAL_NAME = "Kiln"
 SPRITE = ExtResource("70_3jmie")
 PARENT_UPGRADE = NodePath("../Composter")
-Cost = SubResource("Resource_ckjas")
+Cost = SubResource("Resource_iqs7d")
 
-[node name="Demeter" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Demeter" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=512033645 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(416, 160)
 NAME = "Demeter"
 DESCRIPTION = "Hydroponics Pod no longer consumes
@@ -1830,19 +1630,20 @@ triggers."
 INTERNAL_NAME = "Demeter"
 SPRITE = ExtResource("72_q3grg")
 PARENT_UPGRADE = NodePath("../Upcycler")
-Cost = SubResource("Resource_xd0i2")
+Cost = SubResource("Resource_irs2t")
 
-[node name="Hephaestus" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Hephaestus" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1387302401 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(32, 288)
 NAME = "Hephaestus"
 DESCRIPTION = "Kiln operates at no metal cost.
-Foundry operates at no ceramic cost."
+Foundry operates at no ceramic cost.
+Furnace generates +1 energy."
 INTERNAL_NAME = "Hephaestus"
 SPRITE = ExtResource("71_o21ao")
 PARENT_UPGRADE = NodePath("../Forge")
-Cost = SubResource("Resource_gji7u")
+Cost = SubResource("Resource_cjo0j")
 
-[node name="Scrapper" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Scrapper" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1433961943 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(224, 224)
 NAME = "Mulcher"
 DESCRIPTION = "Every other ceramic collected is converted into
@@ -1850,9 +1651,9 @@ an organic."
 INTERNAL_NAME = "Scrapper"
 SPRITE = ExtResource("72_qsqx7")
 PARENT_UPGRADE = NodePath("../Composter")
-Cost = SubResource("Resource_qa8vc")
+Cost = SubResource("Resource_xht7w")
 
-[node name="Forge" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Forge" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=300592306 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(96, 288)
 NAME = "Foundry"
 DESCRIPTION = "Every other ceramic collected is converted into
@@ -1860,9 +1661,9 @@ a metal."
 INTERNAL_NAME = "Forge"
 SPRITE = ExtResource("73_4ydo1")
 PARENT_UPGRADE = NodePath("../Kiln")
-Cost = SubResource("Resource_pcp64")
+Cost = SubResource("Resource_u0vvk")
 
-[node name="ProdLine" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="ProdLine" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=915671325 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(336, 96)
 NAME = "Production Line"
 DESCRIPTION = "Every transformation can trigger other
@@ -1870,9 +1671,9 @@ transformations."
 INTERNAL_NAME = "ProdLine"
 SPRITE = ExtResource("77_x60do")
 PARENT_UPGRADE = NodePath("../Synthesizer")
-Cost = SubResource("Resource_iqmyo")
+Cost = SubResource("Resource_m5i27")
 
-[node name="CoreForge" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="CoreForge" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=591766989 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(96, 352)
 NAME = "Core Forge"
 DESCRIPTION = "Reduces time per core of Core Assembler
@@ -1881,9 +1682,9 @@ Applies after Swift Assembly."
 INTERNAL_NAME = "CoreForge"
 SPRITE = ExtResource("76_awfuo")
 PARENT_UPGRADE = NodePath("../Forge")
-Cost = SubResource("Resource_8de2h")
+Cost = SubResource("Resource_gu62e")
 
-[node name="Synthesizer" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Synthesizer" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=1013301783 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(272, 96)
 NAME = "Synthesizer"
 DESCRIPTION = "Every other organic collected is converted into
@@ -1891,9 +1692,9 @@ a synthetic."
 INTERNAL_NAME = "Processor"
 SPRITE = ExtResource("52_8wr0w")
 PARENT_UPGRADE = NodePath("../Composter")
-Cost = SubResource("Resource_v0aau")
+Cost = SubResource("Resource_s2ryg")
 
-[node name="SwiftAssembly" parent="Camera2D/TechTree/BottomRight/Farming" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="SwiftAssembly" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=487843657 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(288, 32)
 NAME = "Swift Assembly"
 DESCRIPTION = "Quickens time per core of Core Assembler by
@@ -1902,18 +1703,18 @@ INTERNAL_NAME = "SwiftAssembly"
 SPRITE = ExtResource("76_1obe8")
 PARENT_UPGRADE = NodePath("../Synthesizer")
 MAX_LEVEL = 2
-Cost = SubResource("Resource_8n286")
+Cost = SubResource("Resource_3hagh")
 
-[node name="StatusMonitor" parent="Camera2D/TechTree/BottomRight" instance=ExtResource("4_r883k")]
+[node name="StatusMonitor" parent="Camera2D/TechTree/BottomRight" unique_id=1378627454 instance=ExtResource("4_r883k")]
 position = Vector2(32, 32)
 NAME = "Status Monitor"
 DESCRIPTION = "Displays energy levels in-run."
 INTERNAL_NAME = "StatusMonitor"
 SPRITE = ExtResource("59_4b4q2")
 PRE_BOUGHT = true
-Cost = SubResource("Resource_qruf7")
+Cost = SubResource("Resource_foa77")
 
-[node name="Station" parent="Camera2D/TechTree/BottomRight" node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
+[node name="Station" parent="Camera2D/TechTree/BottomRight" unique_id=1935814459 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(112, 96)
 NAME = "Borealis Station"
 DESCRIPTION = "Deploy a protective station at run start.
@@ -1921,7 +1722,7 @@ Doesn't do a whole lot on its own."
 INTERNAL_NAME = "Borealis"
 SPRITE = ExtResource("91_xsyma")
 PARENT_UPGRADE = NodePath("../Farming/CoreAssembler")
-Cost = SubResource("Resource_cv1xp")
+Cost = SubResource("Resource_24yvv")
 
 [connection signal="pressed" from="CanvasLayer/Control/run" to="CanvasLayer/Control" method="_on_run_pressed"]
 [connection signal="pressed" from="CanvasLayer/Control/main menu" to="CanvasLayer/Control" method="_on_main_menu_pressed"]

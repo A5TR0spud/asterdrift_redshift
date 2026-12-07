@@ -238,7 +238,10 @@ func _onOrganicCollected(type: Materials.Mats = Materials.Mats.Organics, Sources
 		FurnaceCount += 1
 		if FurnaceCount % 2 == 0:
 			Sources.append(Notification.Sources.FURNACE)
-			RunHandler.TimeLeft += 1
+			var t: float = 1
+			if UpgradesManager.Load("Hephaestus") > 0:
+				t = 2
+			RunHandler.TimeLeft += t
 			NotificationsManager.SendTransformNotification(type, Materials.Mats.Energy, Sources)
 			return
 	if RunHandler.AddResource(Materials.Mats.Organics):

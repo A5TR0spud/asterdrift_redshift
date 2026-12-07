@@ -222,7 +222,7 @@ func ReloadParentLine():
 	if PARENT_UPGRADE && SHOW_PARENT_LINE:
 		ParentLine.show()
 		var dir : Vector2 = PARENT_UPGRADE.global_position - global_position
-		ParentLine.points[1] = dir
+		ParentLine.set_point_position(1, dir)
 		if PARENT_UPGRADE.CurrentLevel > 0:
 			ParentLine.default_color = Color(1,1,1,1)
 			ParentLine.self_modulate = Color(1,1,1,1)

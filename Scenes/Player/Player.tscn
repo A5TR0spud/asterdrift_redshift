@@ -1,4 +1,4 @@
-[gd_scene load_steps=56 format=3 uid="uid://dkounxxjgekmy"]
+[gd_scene format=3 uid="uid://dkounxxjgekmy"]
 
 [ext_resource type="Script" uid="uid://6f186f8posq5" path="res://Scenes/Player/player.gd" id="1_wd8h7"]
 [ext_resource type="Script" uid="uid://bnpsm3t7k0f7x" path="res://Scenes/Player/hide_in_garage.gd" id="2_3ujnm"]
@@ -160,7 +160,7 @@ shader = ExtResource("23_743qs")
 shader_parameter/color = Color(0, 1, 0, 0.25098)
 shader_parameter/threshold = 0.497
 
-[node name="Player" type="RigidBody2D"]
+[node name="Player" type="RigidBody2D" unique_id=360917431]
 rotation = -1.5708
 disable_mode = 2
 collision_layer = 2
@@ -174,67 +174,67 @@ script = ExtResource("1_wd8h7")
 isPlayer = true
 Radius = 13.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=287124005]
 z_index = 7
 shape = SubResource("CircleShape2D_kl7m2")
 debug_color = Color(0, 0.595, 0.7, 0)
 
-[node name="ShipVisuals" type="Node2D" parent="."]
+[node name="ShipVisuals" type="Node2D" parent="." unique_id=377835616]
 z_index = 100
 rotation = 1.5708
 script = ExtResource("3_qew4i")
 
-[node name="Hull" type="Sprite2D" parent="ShipVisuals"]
-modulate = Color(0.211765, 0.239216, 0.321569, 1)
+[node name="Hull" type="Sprite2D" parent="ShipVisuals" unique_id=719165656]
+modulate = Color(0.21176471, 0.23921569, 0.32156864, 1)
 texture = ExtResource("3_nyebr")
 
-[node name="Cockpit" type="Sprite2D" parent="ShipVisuals"]
-modulate = Color(0.00392157, 0, 0.121569, 1)
+[node name="Cockpit" type="Sprite2D" parent="ShipVisuals" unique_id=1633813845]
+modulate = Color(0.003921569, 0, 0.12156863, 1)
 z_index = 1
 texture = ExtResource("4_bpyr2")
 
-[node name="Accents" type="Node2D" parent="ShipVisuals"]
-modulate = Color(0.278431, 0.54902, 0.74902, 1)
+[node name="Accents" type="Node2D" parent="ShipVisuals" unique_id=299987827]
+modulate = Color(0.2784314, 0.54901963, 0.7490196, 1)
 script = ExtResource("7_m5e4n")
 
-[node name="Standard" type="Sprite2D" parent="ShipVisuals/Accents"]
+[node name="Standard" type="Sprite2D" parent="ShipVisuals/Accents" unique_id=1808961760]
 z_index = 3
 texture = ExtResource("6_uxtss")
 
-[node name="Hornet" type="Sprite2D" parent="ShipVisuals/Accents"]
+[node name="Hornet" type="Sprite2D" parent="ShipVisuals/Accents" unique_id=1891703535]
 visible = false
 z_index = 3
 texture = ExtResource("7_oxlck")
 
-[node name="Greeble" type="Sprite2D" parent="ShipVisuals/Accents"]
+[node name="Greeble" type="Sprite2D" parent="ShipVisuals/Accents" unique_id=749627021]
 visible = false
 z_index = 3
 texture = ExtResource("8_a3clv")
 
-[node name="Inline" type="Sprite2D" parent="ShipVisuals"]
-modulate = Color(0.129412, 0.145098, 0.196078, 1)
+[node name="Inline" type="Sprite2D" parent="ShipVisuals" unique_id=403730697]
+modulate = Color(0.12941177, 0.14509805, 0.19607843, 1)
 z_index = 5
 texture = ExtResource("11_vsl33")
 
-[node name="Outline" type="Sprite2D" parent="ShipVisuals"]
-modulate = Color(0.2, 0.545098, 1, 1)
+[node name="Outline" type="Sprite2D" parent="ShipVisuals" unique_id=287484666]
+modulate = Color(0.2, 0.54509807, 1, 1)
 z_index = 6
 texture = ExtResource("12_m2iy2")
 
-[node name="Blinkers" type="Sprite2D" parent="ShipVisuals"]
-self_modulate = Color(0, 0, 0, 1)
+[node name="Blinkers" type="Sprite2D" parent="ShipVisuals" unique_id=365786175]
+self_modulate = Color(1, 0, 0, 1)
 z_index = 6
 texture = ExtResource("9_mirtk")
 script = ExtResource("4_tpib4")
 
-[node name="OnLight" type="Sprite2D" parent="ShipVisuals/Blinkers"]
+[node name="OnLight" type="Sprite2D" parent="ShipVisuals/Blinkers" unique_id=1710896154]
 texture = ExtResource("15_e4kic")
 
-[node name="ThrusterParticles" type="Node2D" parent="ShipVisuals"]
+[node name="ThrusterParticles" type="Node2D" parent="ShipVisuals" unique_id=39339439]
 material = SubResource("ShaderMaterial_chy61")
 script = ExtResource("2_3ujnm")
 
-[node name="Main" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="Main" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=1054222874]
 use_parent_material = true
 offset_left = -5.0
 offset_top = 11.0
@@ -242,7 +242,7 @@ offset_right = 5.0
 offset_bottom = 76.0
 color = Color(1, 1, 0.717647, 1)
 
-[node name="TopRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="TopRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=1105783880]
 use_parent_material = true
 offset_left = 10.0
 offset_top = -4.0
@@ -252,7 +252,7 @@ rotation = -1.52716
 pivot_offset = Vector2(2, 0)
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="BottomRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="BottomRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=1703370096]
 use_parent_material = true
 offset_left = 6.0
 offset_top = 10.0
@@ -261,7 +261,7 @@ offset_bottom = 37.0
 rotation = -1.61443
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="TopLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="TopLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=791983]
 use_parent_material = true
 offset_left = -12.0
 offset_top = -4.0
@@ -270,7 +270,7 @@ offset_bottom = 23.0
 rotation = 1.52716
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="BottomLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="BottomLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=1173662701]
 use_parent_material = true
 offset_left = -8.0
 offset_top = 10.0
@@ -280,7 +280,7 @@ rotation = 1.61443
 pivot_offset = Vector2(2, 0)
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="ReverseLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="ReverseLeft" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=658811805]
 use_parent_material = true
 offset_left = -7.0
 offset_top = -7.0
@@ -289,7 +289,7 @@ offset_bottom = 20.0
 rotation = 2.96706
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="ReverseRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles"]
+[node name="ReverseRight" type="ColorRect" parent="ShipVisuals/ThrusterParticles" unique_id=1431134540]
 use_parent_material = true
 offset_left = 5.0
 offset_top = -7.0
@@ -299,78 +299,78 @@ rotation = 3.31613
 pivot_offset = Vector2(2, 0)
 color = Color(0.74902, 0.87451, 1, 1)
 
-[node name="RCS" type="Node2D" parent="."]
+[node name="RCS" type="Node2D" parent="." unique_id=281904412]
 top_level = true
 script = ExtResource("13_mbj2r")
 
-[node name="RCSTarget" type="Marker2D" parent="RCS"]
+[node name="RCSTarget" type="Marker2D" parent="RCS" unique_id=856110412]
 position = Vector2(0, -32)
 
-[node name="RcsReticle" type="Sprite2D" parent="RCS/RCSTarget"]
+[node name="RcsReticle" type="Sprite2D" parent="RCS/RCSTarget" unique_id=1514615016]
 texture = ExtResource("13_lfga7")
 
-[node name="PlayerStatBlock" type="Node" parent="."]
+[node name="PlayerStatBlock" type="Node" parent="." unique_id=1478730860]
 script = ExtResource("13_xyph6")
 
-[node name="RemoteTransforms" type="Node2D" parent="."]
+[node name="RemoteTransforms" type="Node2D" parent="." unique_id=218470832]
 
-[node name="RCSTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="RCSTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=1790161378]
 remote_path = NodePath("../../RCS")
 update_rotation = false
 
-[node name="HookTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="HookTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=554609846]
 remote_path = NodePath("../../Manipulator")
 update_rotation = false
 
-[node name="LaserTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="LaserTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=697008778]
 remote_path = NodePath("../../NeedleLaserManager")
 update_rotation = false
 
-[node name="ShieldTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="ShieldTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=858002297]
 remote_path = NodePath("../../ShieldProjector")
 update_rotation = false
 
-[node name="RadarTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="RadarTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=1229725115]
 remote_path = NodePath("../../Radar")
 update_rotation = false
 
-[node name="MagnetTransform" type="RemoteTransform2D" parent="RemoteTransforms"]
+[node name="MagnetTransform" type="RemoteTransform2D" parent="RemoteTransforms" unique_id=1151502801]
 remote_path = NodePath("../../MagnetArea")
 update_rotation = false
 
-[node name="Manipulator" type="Node2D" parent="."]
+[node name="Manipulator" type="Node2D" parent="." unique_id=929658683]
 visible = false
 top_level = true
 z_index = -1
 script = ExtResource("14_u3e7e")
 
-[node name="ManipulatorArea" type="Area2D" parent="Manipulator"]
+[node name="ManipulatorArea" type="Area2D" parent="Manipulator" unique_id=915985643]
 collision_layer = 0
 collision_mask = 4
 monitorable = false
 priority = 1
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Manipulator/ManipulatorArea"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Manipulator/ManipulatorArea" unique_id=1556379009]
 shape = SubResource("CircleShape2D_qfng1")
 debug_color = Color(0.785, 0.14, 1, 0)
 
-[node name="GrabBox" type="Area2D" parent="Manipulator"]
+[node name="GrabBox" type="Area2D" parent="Manipulator" unique_id=256853079]
 z_index = 110
 collision_layer = 0
 collision_mask = 4
 monitorable = false
 priority = 2
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Manipulator/GrabBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Manipulator/GrabBox" unique_id=589450011]
 shape = SubResource("CircleShape2D_fveu6")
 debug_color = Color(0.7, 0.583333, 0, 0)
 
-[node name="BaseSprite" type="Node2D" parent="Manipulator"]
+[node name="BaseSprite" type="Node2D" parent="Manipulator" unique_id=1665379170]
 visible = false
-rotation = -1.5708
+rotation = -1.5707964
 
-[node name="ArmSprite" type="Sprite2D" parent="Manipulator/BaseSprite"]
-self_modulate = Color(0.211765, 0.239216, 0.321569, 1)
+[node name="ArmSprite" type="Sprite2D" parent="Manipulator/BaseSprite" unique_id=127217814]
+self_modulate = Color(0.21176471, 0.23921569, 0.32156864, 1)
 z_index = -1
 position = Vector2(0, -13)
 scale = Vector2(0.999866, 0.999866)
@@ -379,72 +379,72 @@ centered = false
 offset = Vector2(-3, 1)
 flip_v = true
 
-[node name="ArmAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite"]
-self_modulate = Color(0.278431, 0.54902, 0.74902, 1)
+[node name="ArmAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite" unique_id=1406746789]
+self_modulate = Color(0.2784314, 0.54901963, 0.7490196, 1)
 texture = SubResource("AtlasTexture_0mogm")
 centered = false
 offset = Vector2(-3, 1)
 flip_v = true
 
-[node name="RHSGrabber" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite"]
-self_modulate = Color(0.211765, 0.239216, 0.321569, 1)
+[node name="RHSGrabber" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite" unique_id=1250857796]
+self_modulate = Color(0.21176471, 0.23921569, 0.32156864, 1)
 position = Vector2(-0.000115806, 7.5)
-rotation = 0.785398
+rotation = 0.7853982
 texture = SubResource("AtlasTexture_nfpwv")
 centered = false
 offset = Vector2(-3, -1)
 flip_v = true
 
-[node name="RHSGAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite/RHSGrabber"]
-self_modulate = Color(0.278431, 0.54902, 0.74902, 1)
+[node name="RHSGAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite/RHSGrabber" unique_id=746597749]
+self_modulate = Color(0.2784314, 0.54901963, 0.7490196, 1)
 texture = SubResource("AtlasTexture_5pmms")
 centered = false
 offset = Vector2(-3, -1)
 flip_v = true
 
-[node name="LHSGrabber" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite"]
-self_modulate = Color(0.211765, 0.239216, 0.321569, 1)
+[node name="LHSGrabber" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite" unique_id=969765877]
+self_modulate = Color(0.21176471, 0.23921569, 0.32156864, 1)
 position = Vector2(-0.000115806, 7.5)
-rotation = -0.785398
+rotation = -0.7853982
 texture = SubResource("AtlasTexture_seq18")
 centered = false
 offset = Vector2(-1, -1)
 flip_h = true
 flip_v = true
 
-[node name="LHSGAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite/LHSGrabber"]
-self_modulate = Color(0.278431, 0.54902, 0.74902, 1)
+[node name="LHSGAccent" type="Sprite2D" parent="Manipulator/BaseSprite/ArmSprite/LHSGrabber" unique_id=2132243174]
+self_modulate = Color(0.2784314, 0.54901963, 0.7490196, 1)
 texture = SubResource("AtlasTexture_g53c2")
 centered = false
 offset = Vector2(-1, -1)
 flip_h = true
 flip_v = true
 
-[node name="Extendo" type="Line2D" parent="Manipulator/BaseSprite"]
+[node name="Extendo" type="Line2D" parent="Manipulator/BaseSprite" unique_id=65798051]
 z_index = -2
 points = PackedVector2Array(0, 0, 0, -12)
 width = 1.0
-default_color = Color(0.129412, 0.145098, 0.196078, 1)
+default_color = Color(0.12941177, 0.14509805, 0.19607843, 1)
 
-[node name="NeedleLaserManager" type="Node2D" parent="."]
+[node name="NeedleLaserManager" type="Node2D" parent="." unique_id=1475358359]
 visible = false
 top_level = true
 z_index = -50
 script = ExtResource("18_yrk6l")
 
-[node name="LaserArea" type="Area2D" parent="NeedleLaserManager"]
+[node name="LaserArea" type="Area2D" parent="NeedleLaserManager" unique_id=36242672]
 collision_layer = 0
 collision_mask = 5
 monitorable = false
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="NeedleLaserManager/LaserArea"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="NeedleLaserManager/LaserArea" unique_id=87027708]
 z_index = -105
 shape = SubResource("CircleShape2D_kk0yk")
 debug_color = Color(0.15, 0.546667, 1, 0)
 
-[node name="LaserList" type="Node2D" parent="NeedleLaserManager"]
+[node name="LaserList" type="Node2D" parent="NeedleLaserManager" unique_id=1130220499]
 
-[node name="ApolloCorona" type="ColorRect" parent="NeedleLaserManager"]
+[node name="ApolloCorona" type="ColorRect" parent="NeedleLaserManager" unique_id=267420172]
 visible = false
 modulate = Color(1, 1, 1, 0.74902)
 material = SubResource("ShaderMaterial_eptyk")
@@ -461,7 +461,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(16, 16)
 
-[node name="ApolloFlare" type="ColorRect" parent="NeedleLaserManager/ApolloCorona"]
+[node name="ApolloFlare" type="ColorRect" parent="NeedleLaserManager/ApolloCorona" unique_id=1260196519]
 material = SubResource("ShaderMaterial_1q01y")
 layout_mode = 1
 anchors_preset = 8
@@ -476,7 +476,7 @@ offset_bottom = 8.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MagnetArea" type="Area2D" parent="."]
+[node name="MagnetArea" type="Area2D" parent="." unique_id=1498980453]
 visible = false
 top_level = true
 z_index = -200
@@ -487,11 +487,11 @@ collision_mask = 5
 monitorable = false
 script = ExtResource("15_8a6ob")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="MagnetArea"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="MagnetArea" unique_id=103469654]
 shape = SubResource("CircleShape2D_nf5yv")
 debug_color = Color(0.653333, 0.7, 0, 0)
 
-[node name="Attract" type="ColorRect" parent="MagnetArea"]
+[node name="Attract" type="ColorRect" parent="MagnetArea" unique_id=41995885]
 material = SubResource("ShaderMaterial_837mv")
 anchors_preset = 8
 anchor_left = 0.5
@@ -506,7 +506,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(10, 10)
 
-[node name="Repel" type="ColorRect" parent="MagnetArea"]
+[node name="Repel" type="ColorRect" parent="MagnetArea" unique_id=1667431214]
 material = SubResource("ShaderMaterial_ostx6")
 anchors_preset = 8
 anchor_left = 0.5
@@ -521,7 +521,7 @@ grow_horizontal = 2
 grow_vertical = 2
 scale = Vector2(10, 10)
 
-[node name="StasisBay" type="ColorRect" parent="MagnetArea"]
+[node name="StasisBay" type="ColorRect" parent="MagnetArea" unique_id=2115056704]
 visible = false
 material = SubResource("ShaderMaterial_lrr8l")
 offset_left = -80.0
@@ -530,7 +530,7 @@ offset_right = -64.0
 offset_bottom = -64.0
 scale = Vector2(10, 10)
 
-[node name="TractorBay" type="ColorRect" parent="MagnetArea"]
+[node name="TractorBay" type="ColorRect" parent="MagnetArea" unique_id=1712762489]
 visible = false
 material = SubResource("ShaderMaterial_aon4f")
 offset_left = -80.0
@@ -539,7 +539,7 @@ offset_right = -64.0
 offset_bottom = -64.0
 scale = Vector2(10, 10)
 
-[node name="Tesla" type="ColorRect" parent="MagnetArea"]
+[node name="Tesla" type="ColorRect" parent="MagnetArea" unique_id=571082653]
 visible = false
 material = SubResource("ShaderMaterial_5rid5")
 offset_left = -80.0
@@ -548,7 +548,7 @@ offset_right = -64.0
 offset_bottom = -64.0
 scale = Vector2(10, 10)
 
-[node name="ShieldProjector" type="Area2D" parent="."]
+[node name="ShieldProjector" type="Area2D" parent="." unique_id=1613253761]
 visible = false
 top_level = true
 rotation = -1.5708
@@ -557,20 +557,20 @@ monitorable = false
 priority = 5
 script = ExtResource("22_himiw")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ShieldProjector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ShieldProjector" unique_id=1983078140]
 shape = SubResource("CircleShape2D_m7d02")
 debug_color = Color(0, 0.595, 0.7, 0)
 
-[node name="BounceShield" type="Sprite2D" parent="ShieldProjector"]
+[node name="BounceShield" type="Sprite2D" parent="ShieldProjector" unique_id=53043876]
 visible = false
 top_level = true
 texture = ExtResource("23_p2wwt")
 
-[node name="RemoteTransform2D" type="RemoteTransform2D" parent="ShieldProjector"]
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="ShieldProjector" unique_id=775859956]
 remote_path = NodePath("../BounceShield")
 update_rotation = false
 
-[node name="Radar" type="Area2D" parent="."]
+[node name="Radar" type="Area2D" parent="." unique_id=1969298893]
 visible = false
 top_level = true
 rotation = -1.5708
@@ -579,15 +579,15 @@ collision_mask = 5
 monitorable = false
 script = ExtResource("29_xcgy5")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Radar"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Radar" unique_id=252988764]
 shape = SubResource("CircleShape2D_qliv8")
 debug_color = Color(0.164, 0.644, 0, 0)
 
-[node name="PlayerUI" type="CanvasLayer" parent="."]
+[node name="PlayerUI" type="CanvasLayer" parent="." unique_id=1145994291]
 visible = false
 script = ExtResource("32_1fp14")
 
-[node name="Control" type="Control" parent="PlayerUI"]
+[node name="Control" type="Control" parent="PlayerUI" unique_id=1249085867]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -596,7 +596,7 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 
-[node name="Radar" type="Control" parent="PlayerUI/Control"]
+[node name="Radar" type="Control" parent="PlayerUI/Control" unique_id=266538774]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -607,14 +607,14 @@ offset_right = 82.0
 offset_bottom = -83.0
 grow_vertical = 0
 
-[node name="List" type="Control" parent="PlayerUI/Control/Radar"]
+[node name="List" type="Control" parent="PlayerUI/Control/Radar" unique_id=2111462982]
 z_index = 5
 z_as_relative = false
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="PlayerIndicator" type="TextureRect" parent="PlayerUI/Control/Radar"]
+[node name="PlayerIndicator" type="TextureRect" parent="PlayerUI/Control/Radar" unique_id=1920598088]
 z_as_relative = false
 layout_mode = 0
 offset_left = -4.0
@@ -625,7 +625,7 @@ pivot_offset = Vector2(4.5, 4.5)
 texture = ExtResource("31_yphpt")
 stretch_mode = 2
 
-[node name="ColorRect" type="ColorRect" parent="PlayerUI/Control/Radar"]
+[node name="ColorRect" type="ColorRect" parent="PlayerUI/Control/Radar" unique_id=2147531]
 z_as_relative = false
 material = SubResource("ShaderMaterial_nm70t")
 layout_mode = 0

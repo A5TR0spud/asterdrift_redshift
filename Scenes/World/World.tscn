@@ -1,4 +1,4 @@
-[gd_scene load_steps=57 format=3 uid="uid://depkd23s70wtg"]
+[gd_scene format=3 uid="uid://depkd23s70wtg"]
 
 [ext_resource type="Script" uid="uid://wkjoifimcgte" path="res://Scenes/World/world.gd" id="1_1esw0"]
 [ext_resource type="PackedScene" uid="uid://dkounxxjgekmy" path="res://Scenes/Player/Player.tscn" id="1_83k77"]
@@ -109,14 +109,9 @@ font = ExtResource("18_daekn")
 [sub_resource type="LabelSettings" id="LabelSettings_740c2"]
 font = ExtResource("18_daekn")
 
-[sub_resource type="Resource" id="Resource_vegdo"]
+[sub_resource type="Resource" id="Resource_41ig8"]
 resource_local_to_scene = true
 script = ExtResource("7_m8q4m")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ddkxt"]
 draw_center = false
@@ -128,23 +123,13 @@ expand_margin_bottom = 3.0
 [sub_resource type="LabelSettings" id="LabelSettings_e88ae"]
 font = ExtResource("18_daekn")
 
-[sub_resource type="Resource" id="Resource_b8x27"]
+[sub_resource type="Resource" id="Resource_hlwfy"]
 resource_local_to_scene = true
 script = ExtResource("7_m8q4m")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
-[sub_resource type="Resource" id="Resource_ahnf1"]
+[sub_resource type="Resource" id="Resource_ecorn"]
 resource_local_to_scene = true
 script = ExtResource("7_m8q4m")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
 [sub_resource type="LabelSettings" id="LabelSettings_lvjjx"]
 font = ExtResource("18_daekn")
@@ -196,11 +181,6 @@ anti_aliasing = false
 
 [sub_resource type="Resource" id="Resource_67px5"]
 script = ExtResource("7_m8q4m")
-Metals = 0
-Ceramics = 0
-Synthetics = 0
-Organics = 0
-Components = 0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ud3dr"]
 size = Vector2(5000, 5000)
@@ -208,10 +188,10 @@ size = Vector2(5000, 5000)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x62ss"]
 size = Vector2(10000, 10000)
 
-[node name="World" type="Node2D"]
+[node name="World" type="Node2D" unique_id=2142362533]
 script = ExtResource("1_1esw0")
 
-[node name="DecorationSpawner" type="Node2D" parent="."]
+[node name="DecorationSpawner" type="Node2D" parent="." unique_id=722358672]
 script = ExtResource("8_fn0el")
 Metals = 404
 Ceramics = 404
@@ -221,7 +201,7 @@ Cores = 1
 InitialAsteroids = 720
 InitialComets = 0
 
-[node name="Station" type="StaticBody2D" parent="DecorationSpawner"]
+[node name="Station" type="StaticBody2D" parent="DecorationSpawner" unique_id=211965016]
 z_index = -1024
 z_as_relative = false
 collision_layer = 8
@@ -229,52 +209,52 @@ collision_mask = 0
 constant_angular_velocity = 0.10472
 script = ExtResource("3_a1u38")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="DecorationSpawner/Station"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="DecorationSpawner/Station" unique_id=2076941834]
 shape = SubResource("CircleShape2D_5h2dj")
 debug_color = Color(0, 0.6, 0.701961, 0)
 
-[node name="StationSprite" type="Sprite2D" parent="DecorationSpawner/Station"]
+[node name="StationSprite" type="Sprite2D" parent="DecorationSpawner/Station" unique_id=1543411213]
 texture = ExtResource("3_ag1d4")
 script = ExtResource("4_7rpfa")
 
-[node name="MassDriver" type="Node2D" parent="DecorationSpawner/Station/StationSprite"]
+[node name="MassDriver" type="Node2D" parent="DecorationSpawner/Station/StationSprite" unique_id=2063405584]
 position = Vector2(-241, 1)
 script = ExtResource("6_bm0fh")
 
-[node name="MassDriverSprite" type="Sprite2D" parent="DecorationSpawner/Station/StationSprite/MassDriver"]
+[node name="MassDriverSprite" type="Sprite2D" parent="DecorationSpawner/Station/StationSprite/MassDriver" unique_id=1342185180]
 texture = ExtResource("6_0k340")
 
-[node name="MassDriverCooldown" type="Timer" parent="DecorationSpawner/Station/StationSprite/MassDriver"]
+[node name="MassDriverCooldown" type="Timer" parent="DecorationSpawner/Station/StationSprite/MassDriver" unique_id=1882930078]
 wait_time = 20.0
 autostart = true
 
-[node name="ListTransform" type="RemoteTransform2D" parent="DecorationSpawner/Station/StationSprite/MassDriver"]
+[node name="ListTransform" type="RemoteTransform2D" parent="DecorationSpawner/Station/StationSprite/MassDriver" unique_id=70282103]
 remote_path = NodePath("../List")
 update_rotation = false
 
-[node name="List" type="Node2D" parent="DecorationSpawner/Station/StationSprite/MassDriver"]
+[node name="List" type="Node2D" parent="DecorationSpawner/Station/StationSprite/MassDriver" unique_id=1494831590]
 top_level = true
 z_index = -10
 position = Vector2(-241, 1)
 
-[node name="Player" parent="." instance=ExtResource("1_83k77")]
+[node name="Player" parent="." unique_id=1116817306 instance=ExtResource("1_83k77")]
 z_index = 100
 
-[node name="WorldTransform" type="RemoteTransform2D" parent="Player"]
+[node name="WorldTransform" type="RemoteTransform2D" parent="Player" unique_id=317153392]
 remote_path = NodePath("../../WorldBounds")
 update_rotation = false
 update_scale = false
 
-[node name="Camera" type="Camera2D" parent="." node_paths=PackedStringArray("Player")]
+[node name="Camera" type="Camera2D" parent="." unique_id=1560501435 node_paths=PackedStringArray("Player")]
 ignore_rotation = false
 rotation_smoothing_enabled = true
 script = ExtResource("3_jlwng")
 Player = NodePath("../Player")
 
-[node name="Background" type="CanvasLayer" parent="."]
+[node name="Background" type="CanvasLayer" parent="." unique_id=1288764982]
 layer = -1
 
-[node name="AstralShift" type="ColorRect" parent="Background"]
+[node name="AstralShift" type="ColorRect" parent="Background" unique_id=2082621932]
 material = SubResource("ShaderMaterial_jbiqx")
 anchors_preset = 15
 anchor_right = 1.0
@@ -283,7 +263,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Starfall_Layer1" type="TextureRect" parent="Background"]
+[node name="Starfall_Layer1" type="TextureRect" parent="Background" unique_id=719669341]
 material = SubResource("ShaderMaterial_viq4l")
 anchors_preset = 15
 anchor_right = 1.0
@@ -294,7 +274,7 @@ texture = ExtResource("10_wix40")
 expand_mode = 2
 stretch_mode = 1
 
-[node name="Starfall_Layer2" type="TextureRect" parent="Background"]
+[node name="Starfall_Layer2" type="TextureRect" parent="Background" unique_id=1546295301]
 self_modulate = Color(1, 1, 1, 0.498039)
 material = SubResource("ShaderMaterial_nklna")
 anchors_preset = 15
@@ -307,9 +287,9 @@ expand_mode = 2
 stretch_mode = 1
 flip_h = true
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1460133556]
 
-[node name="Control" type="Control" parent="CanvasLayer"]
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=172129785]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -317,7 +297,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="EndRunButton" type="Button" parent="CanvasLayer/Control"]
+[node name="EndRunButton" type="Button" parent="CanvasLayer/Control" unique_id=1623908502]
 layout_mode = 1
 anchors_preset = 3
 anchor_left = 1.0
@@ -334,7 +314,7 @@ theme_override_fonts/font = ExtResource("18_daekn")
 theme_override_font_sizes/font_size = 16
 text = "terminate run"
 
-[node name="EnergyMeter" type="ProgressBar" parent="CanvasLayer/Control"]
+[node name="EnergyMeter" type="ProgressBar" parent="CanvasLayer/Control" unique_id=1826835687]
 layout_mode = 1
 anchors_preset = -1
 offset_left = 122.0
@@ -350,7 +330,7 @@ allow_greater = true
 show_percentage = false
 script = ExtResource("9_8ooxm")
 
-[node name="EnergyStatuses" type="HBoxContainer" parent="CanvasLayer/Control/EnergyMeter"]
+[node name="EnergyStatuses" type="HBoxContainer" parent="CanvasLayer/Control/EnergyMeter" unique_id=1085916728]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -359,19 +339,19 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = -5
 
-[node name="Solar" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses"]
+[node name="Solar" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses" unique_id=1406698182]
 z_index = 6
 layout_mode = 2
 texture = ExtResource("8_awsfj")
 stretch_mode = 2
 
-[node name="Charger" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses"]
+[node name="Charger" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses" unique_id=1100443342]
 z_index = 6
 layout_mode = 2
 texture = ExtResource("9_r5t40")
 stretch_mode = 2
 
-[node name="Solar" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter"]
+[node name="Solar" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=1722151446]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -385,7 +365,7 @@ value = 30.0
 fill_mode = 1
 show_percentage = false
 
-[node name="Charger" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter"]
+[node name="Charger" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=753209119]
 layout_mode = 1
 anchors_preset = 9
 anchor_bottom = 1.0
@@ -399,7 +379,7 @@ step = 1.0
 value = 1.0
 show_percentage = false
 
-[node name="EnergyLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter"]
+[node name="EnergyLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter" unique_id=286010620]
 z_index = 1
 layout_mode = 1
 anchors_preset = 9
@@ -412,9 +392,8 @@ text = "30.0"
 label_settings = SubResource("LabelSettings_d6e1y")
 horizontal_alignment = 1
 vertical_alignment = 1
-autowrap_mode = 1
 
-[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyLabel"]
+[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyLabel" unique_id=806334828]
 layout_mode = 1
 anchors_preset = -1
 anchor_top = 0.0625
@@ -430,7 +409,7 @@ texture = ExtResource("10_k0f34")
 stretch_mode = 2
 metadata/_edit_use_anchors_ = true
 
-[node name="BackupBattery" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter"]
+[node name="BackupBattery" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=251643177]
 layout_mode = 1
 anchors_preset = 2
 anchor_top = 1.0
@@ -446,7 +425,7 @@ value = 15.0
 show_percentage = false
 script = ExtResource("8_fgev5")
 
-[node name="BackupIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/BackupBattery"]
+[node name="BackupIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/BackupBattery" unique_id=868075103]
 visible = false
 layout_mode = 1
 anchors_preset = 9
@@ -459,7 +438,7 @@ expand_mode = 2
 stretch_mode = 4
 metadata/_edit_use_anchors_ = true
 
-[node name="EndRunScreenControl" type="Control" parent="CanvasLayer/Control"]
+[node name="EndRunScreenControl" type="Control" parent="CanvasLayer/Control" unique_id=1169246083]
 layout_mode = 1
 anchor_left = 0.264
 anchor_top = 0.111
@@ -472,7 +451,7 @@ offset_bottom = 0.039978
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/EndRunScreenControl"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/EndRunScreenControl" unique_id=2044381696]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -481,58 +460,57 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="OverviewLabel" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer"]
+[node name="OverviewLabel" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer" unique_id=790875627]
 layout_mode = 2
 text = "Run Overview"
 label_settings = SubResource("LabelSettings_0ac8c")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="StatsPanel" type="PanelContainer" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer"]
+[node name="StatsPanel" type="PanelContainer" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer" unique_id=1913630954]
 layout_mode = 2
 script = ExtResource("5_ukl6o")
 
-[node name="StatsContainer" type="VBoxContainer" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel"]
+[node name="StatsContainer" type="VBoxContainer" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel" unique_id=1549680659]
 layout_mode = 2
 
-[node name="Time" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer"]
+[node name="Time" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer" unique_id=1094882383]
 layout_mode = 2
 text = "Time Spent:"
 label_settings = SubResource("LabelSettings_eki5u")
 
-[node name="Distance" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer"]
+[node name="Distance" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer" unique_id=1409153894]
 layout_mode = 2
 text = "Distance Covered:
 "
 label_settings = SubResource("LabelSettings_gvyva")
 
-[node name="ResourcesLabel" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer"]
+[node name="ResourcesLabel" type="Label" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer" unique_id=2128894029]
 layout_mode = 2
 text = "Resources Gathered:"
 label_settings = SubResource("LabelSettings_740c2")
 
-[node name="ResourceCounter" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer" instance=ExtResource("5_op3xx")]
+[node name="ResourceCounter" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel/StatsContainer" unique_id=1032839893 instance=ExtResource("5_op3xx")]
 layout_mode = 2
 theme_override_constants/h_separation = 16
 columns = 5
-Display = SubResource("Resource_vegdo")
+Display = SubResource("Resource_41ig8")
 SORT = true
 SHOW_TEXT = false
 
-[node name="NewRun" type="Button" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer"]
+[node name="NewRun" type="Button" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer" unique_id=1671208776]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("18_daekn")
 theme_override_font_sizes/font_size = 32
 text = "New Run"
 
-[node name="ReturnToHangar" type="Button" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer"]
+[node name="ReturnToHangar" type="Button" parent="CanvasLayer/Control/EndRunScreenControl/VBoxContainer" unique_id=2134732692]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("18_daekn")
 theme_override_font_sizes/font_size = 32
 text = "Return To Hangar"
 
-[node name="Resources" type="VBoxContainer" parent="CanvasLayer/Control"]
-layout_direction = 2
+[node name="Resources" type="VBoxContainer" parent="CanvasLayer/Control" unique_id=361136258]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
@@ -542,17 +520,18 @@ offset_top = 19.0
 offset_right = -19.0
 offset_bottom = 181.0
 grow_horizontal = 2
+layout_direction = 2
 
-[node name="Inventory" type="HBoxContainer" parent="CanvasLayer/Control/Resources"]
+[node name="Inventory" type="HBoxContainer" parent="CanvasLayer/Control/Resources" unique_id=314691185]
 layout_mode = 2
 size_flags_vertical = 3
 alignment = 2
 
-[node name="Hangar" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory"]
+[node name="Hangar" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory" unique_id=2028141192]
 custom_minimum_size = Vector2(64, 0)
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Hangar"]
+[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Hangar" unique_id=2084453629]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_ddkxt")
 text = "Hangar"
@@ -560,19 +539,19 @@ label_settings = SubResource("LabelSettings_e88ae")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Hangar" instance=ExtResource("5_op3xx")]
+[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Hangar" unique_id=1345578827 instance=ExtResource("5_op3xx")]
 layout_mode = 2
 size_flags_horizontal = 8
-Display = SubResource("Resource_b8x27")
+Display = SubResource("Resource_hlwfy")
 ALWAYS_SHOW = true
 SHOW_TEXT = false
 FLIPPED = true
 
-[node name="Station" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory"]
+[node name="Station" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory" unique_id=1444372916]
 custom_minimum_size = Vector2(64, 0)
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Station"]
+[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Station" unique_id=2143758131]
 layout_mode = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_ddkxt")
 text = "Station"
@@ -580,29 +559,29 @@ label_settings = SubResource("LabelSettings_e88ae")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Station" instance=ExtResource("5_op3xx")]
+[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Station" unique_id=1581757158 instance=ExtResource("5_op3xx")]
 layout_mode = 2
 size_flags_horizontal = 8
-Display = SubResource("Resource_ahnf1")
+Display = SubResource("Resource_ecorn")
 SHOW_TEXT = false
 FLIPPED = true
 
-[node name="Run" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory"]
+[node name="Run" type="VBoxContainer" parent="CanvasLayer/Control/Resources/Inventory" unique_id=1154837627]
 custom_minimum_size = Vector2(64, 0)
 layout_mode = 2
 
-[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Run"]
+[node name="Label" type="Label" parent="CanvasLayer/Control/Resources/Inventory/Run" unique_id=1428453926]
 layout_mode = 2
 text = "Bay"
 label_settings = SubResource("LabelSettings_lvjjx")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Caps" type="PanelContainer" parent="CanvasLayer/Control/Resources/Inventory/Run"]
+[node name="Caps" type="PanelContainer" parent="CanvasLayer/Control/Resources/Inventory/Run" unique_id=1027860743]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_jnhtb")
 
-[node name="SynthCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps"]
+[node name="SynthCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps" unique_id=177457362]
 layout_mode = 2
 theme_override_styles/background = SubResource("StyleBoxEmpty_ymerp")
 theme_override_styles/fill = SubResource("StyleBoxFlat_goukx")
@@ -611,7 +590,7 @@ step = 1.0
 value = 4.0
 show_percentage = false
 
-[node name="MetalCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps"]
+[node name="MetalCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps" unique_id=312760700]
 layout_mode = 2
 theme_override_styles/background = SubResource("StyleBoxEmpty_ymerp")
 theme_override_styles/fill = SubResource("StyleBoxFlat_67r75")
@@ -620,7 +599,7 @@ step = 1.0
 value = 3.0
 show_percentage = false
 
-[node name="OrganCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps"]
+[node name="OrganCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps" unique_id=607085358]
 layout_mode = 2
 theme_override_styles/background = SubResource("StyleBoxEmpty_ymerp")
 theme_override_styles/fill = SubResource("StyleBoxFlat_avs6u")
@@ -629,7 +608,7 @@ step = 1.0
 value = 2.0
 show_percentage = false
 
-[node name="CeramCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps"]
+[node name="CeramCap" type="ProgressBar" parent="CanvasLayer/Control/Resources/Inventory/Run/Caps" unique_id=698527261]
 layout_mode = 2
 theme_override_styles/background = SubResource("StyleBoxEmpty_ymerp")
 theme_override_styles/fill = SubResource("StyleBoxFlat_55734")
@@ -638,7 +617,7 @@ step = 1.0
 value = 1.0
 show_percentage = false
 
-[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Run" instance=ExtResource("5_op3xx")]
+[node name="ResourceCounter" parent="CanvasLayer/Control/Resources/Inventory/Run" unique_id=153462300 instance=ExtResource("5_op3xx")]
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 0
@@ -647,31 +626,31 @@ SORT = true
 SHOW_TEXT = false
 FLIPPED = true
 
-[node name="NotifactionsManager" type="VBoxContainer" parent="CanvasLayer/Control/Resources"]
+[node name="NotifactionsManager" type="VBoxContainer" parent="CanvasLayer/Control/Resources" unique_id=353647962]
 layout_mode = 2
 size_flags_vertical = 0
 theme_override_constants/separation = 0
 script = ExtResource("16_0jwnj")
 
-[node name="PlayerBounds" type="Area2D" parent="."]
+[node name="PlayerBounds" type="Area2D" parent="." unique_id=1425367772]
 visible = false
 collision_layer = 0
 collision_mask = 2
 collision_priority = 201.0
 monitorable = false
 
-[node name="PlayerBoundCollider" type="CollisionShape2D" parent="PlayerBounds"]
+[node name="PlayerBoundCollider" type="CollisionShape2D" parent="PlayerBounds" unique_id=1412926227]
 shape = SubResource("RectangleShape2D_ud3dr")
 debug_color = Color(0, 0.595, 0.7, 0)
 
-[node name="WorldBounds" type="Area2D" parent="."]
+[node name="WorldBounds" type="Area2D" parent="." unique_id=282865879]
 visible = false
 collision_layer = 0
 collision_mask = 5
 collision_priority = 200.0
 monitorable = false
 
-[node name="WorldBoundCollider" type="CollisionShape2D" parent="WorldBounds"]
+[node name="WorldBoundCollider" type="CollisionShape2D" parent="WorldBounds" unique_id=1852001100]
 position = Vector2(-3.99998, -5.00001)
 shape = SubResource("RectangleShape2D_x62ss")
 debug_color = Color(0.311596, 0.621709, 3.85046e-07, 0)

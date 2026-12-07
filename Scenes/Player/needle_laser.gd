@@ -2,7 +2,7 @@
 extends Node2D
 class_name NeedleLaserClass
 
-@onready var Line := $LaserLine
+@onready var Line: Line2D = $LaserLine
 @onready var Target := $LaserTarget
 @onready var Ray := $LaserRay
 @onready var Endpoint := $Endpoint
@@ -119,4 +119,4 @@ func _physics_process(delta) -> void:
 			var normal: Vector2 = Ray.get_collision_normal()
 			var dir: Vector2 = Target.position.normalized()
 			NeedleLaserManager.ApplyLaserEffects(c, point, dir, normal, delta)
-	Line.points[1] = Endpoint.position
+	Line.set_point_position(1, Endpoint.position)
