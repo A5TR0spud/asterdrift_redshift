@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://povgcvf0pe2w"
-path="res://.godot/imported/Apollo.png-f490624fcf59101b31a019b3409489d1.ctex"
+uid="uid://ddj5s2ecivi1d"
+path="res://.godot/imported/ResourcePriority.png-20a98fbbd4ee78a7d8de61dd4fe9304f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Hangar/Upgrades/Apollo.png"
-dest_files=["res://.godot/imported/Apollo.png-f490624fcf59101b31a019b3409489d1.ctex"]
+source_file="res://Assets/Hangar/Upgrades/Laser/ResourcePriority.png"
+dest_files=["res://.godot/imported/ResourcePriority.png-20a98fbbd4ee78a7d8de61dd4fe9304f.ctex"]
 
 [params]
 

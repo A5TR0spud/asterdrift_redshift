@@ -2,22 +2,24 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ddj5s2ecivi1d"
-path="res://.godot/imported/ResourcePriority.png-5855482f1720c24c79d0765d8a7abe47.ctex"
+uid="uid://povgcvf0pe2w"
+path="res://.godot/imported/Apollo.png-62a6bd7e2c7804c87e638b42e5c7a6f3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Hangar/Upgrades/ResourcePriority.png"
-dest_files=["res://.godot/imported/ResourcePriority.png-5855482f1720c24c79d0765d8a7abe47.ctex"]
+source_file="res://Assets/Hangar/Upgrades/Laser/Apollo.png"
+dest_files=["res://.godot/imported/Apollo.png-62a6bd7e2c7804c87e638b42e5c7a6f3.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
 compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
@@ -25,6 +27,10 @@ mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false

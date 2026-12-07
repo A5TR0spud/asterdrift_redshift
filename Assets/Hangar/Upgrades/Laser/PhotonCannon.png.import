@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c8gyxp6tehn6d"
-path="res://.godot/imported/Artemis.png-6d3cca670c7417ac45ab191f5f17720e.ctex"
+uid="uid://cl34t2an2880e"
+path="res://.godot/imported/PhotonCannon.png-d6e38f95e120801827d6a3cedd9014d3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Hangar/Upgrades/Artemis.png"
-dest_files=["res://.godot/imported/Artemis.png-6d3cca670c7417ac45ab191f5f17720e.ctex"]
+source_file="res://Assets/Hangar/Upgrades/Laser/PhotonCannon.png"
+dest_files=["res://.godot/imported/PhotonCannon.png-d6e38f95e120801827d6a3cedd9014d3.ctex"]
 
 [params]
 

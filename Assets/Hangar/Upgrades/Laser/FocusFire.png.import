@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cev52xxb50l2v"
-path="res://.godot/imported/ExtraLaser.png-6f7b0eac716ff9d7f27528a814749031.ctex"
+uid="uid://cpody4d87hiwm"
+path="res://.godot/imported/FocusFire.png-7204861f83083283e9be7ee8d1dd31d4.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Hangar/Upgrades/ExtraLaser.png"
-dest_files=["res://.godot/imported/ExtraLaser.png-6f7b0eac716ff9d7f27528a814749031.ctex"]
+source_file="res://Assets/Hangar/Upgrades/Laser/FocusFire.png"
+dest_files=["res://.godot/imported/FocusFire.png-7204861f83083283e9be7ee8d1dd31d4.ctex"]
 
 [params]
 

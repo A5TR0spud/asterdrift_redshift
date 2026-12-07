@@ -39,6 +39,18 @@ window/stretch/aspect="expand"
 window/stretch/scale_mode="integer"
 mouse_cursor/custom_image="res://Cursor.png"
 
+[file_customization]
+
+folder_colors={
+"res://Assets/": "yellow",
+"res://BUILDS/": "gray",
+"res://Scenes/": "blue",
+"res://Shaders/": "purple",
+"res://Statics/": "gray",
+"res://Styles/": "purple",
+"res://Types/": "gray"
+}
+
 [gui]
 
 theme/custom_font="uid://bj06oub24ay2o"
