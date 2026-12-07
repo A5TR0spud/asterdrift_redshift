@@ -14,15 +14,14 @@
 [ext_resource type="Script" uid="uid://dcs36b1pqptnh" path="res://Statics/Materials.gd" id="7_m8q4m"]
 [ext_resource type="Shader" uid="uid://chvdu88j36ex3" path="res://Shaders/StarryNight.tres" id="8_17e2r"]
 [ext_resource type="Texture2D" uid="uid://cp2k4ek6m36ar" path="res://Assets/UI/Status/SolarPowered.png" id="8_awsfj"]
-[ext_resource type="Script" uid="uid://0gihkiovlqb8" path="res://Scenes/World/backup_battery.gd" id="8_fgev5"]
 [ext_resource type="Script" uid="uid://dea6xv3dsk1rn" path="res://Scenes/World/decoration_spawner.gd" id="8_fn0el"]
 [ext_resource type="Script" uid="uid://dob82ffjy8kly" path="res://Scenes/World/energy_meter.gd" id="9_8ooxm"]
 [ext_resource type="Texture2D" uid="uid://y6uvb10g740p" path="res://Assets/Backdrops/noiseTexture.png" id="9_ik24p"]
 [ext_resource type="Texture2D" uid="uid://ydg6vos31dk" path="res://Assets/UI/Status/ReverseCharge.png" id="9_r5t40"]
 [ext_resource type="Texture2D" uid="uid://dcyu8aj02jcf6" path="res://Assets/Hangar/Resources/Energy.png" id="10_k0f34"]
 [ext_resource type="Texture2D" uid="uid://dtf8hxfnu680n" path="res://Assets/Backdrops/StarTile.png" id="10_wix40"]
-[ext_resource type="Texture2D" uid="uid://cthbemr8dqafd" path="res://Assets/Hangar/Resources/Backup.png" id="12_bchvh"]
 [ext_resource type="Script" uid="uid://bmwsw4reyp0tv" path="res://Scenes/World/notifactions_manager.gd" id="16_0jwnj"]
+[ext_resource type="StyleBox" uid="uid://2ged0frq706e" path="res://Styles/panel_corner_cut.tres" id="16_41ig8"]
 [ext_resource type="FontFile" uid="uid://bj06oub24ay2o" path="res://Assets/Font/Aster.ttf" id="18_daekn"]
 [ext_resource type="Texture2D" uid="uid://da6wmte4jwh7k" path="res://Assets/Hangar/Resources/Clock.png" id="21_hlwfy"]
 
@@ -49,57 +48,9 @@ shader_parameter/YSpeed = -0.003
 shader_parameter/XOffset = 2.23
 shader_parameter/YOffset = 0.18
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0nqut"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y5hp0"]
-bg_color = Color(1, 0.772549, 0.541176, 1)
-border_width_right = 5
-border_color = Color(1, 0.941176, 0.541176, 1)
-corner_radius_bottom_right = 5
-corner_detail = 1
-anti_aliasing = false
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_insix"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tguol"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_left = 5
-border_color = Color(0.239216, 0.458824, 0.815686, 1)
-corner_radius_top_right = 5
-corner_radius_bottom_right = 5
-corner_detail = 1
-anti_aliasing = false
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mdm81"]
-bg_color = Color(0.6, 0.6, 0.6, 0)
-border_width_right = 5
-border_color = Color(0.85098, 0.45098, 0.415686, 1)
-anti_aliasing = false
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ehodu"]
-bg_color = Color(0.85098, 0.45098, 0.415686, 1)
-corner_radius_top_left = 5
-corner_radius_bottom_right = 5
-corner_detail = 1
-anti_aliasing = false
-
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r3vni"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_obs6t"]
-bg_color = Color(0.541176, 0.760784, 1, 1)
-border_width_bottom = 5
-border_color = Color(0.239216, 0.458824, 0.815686, 1)
-corner_radius_top_right = 4
-corner_radius_bottom_left = 4
-corner_detail = 1
-anti_aliasing = false
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ecorn"]
-bg_color = Color(0.29639998, 0.30732, 0.39, 1)
-corner_radius_top_left = 5
-corner_radius_bottom_right = 5
-corner_detail = 1
-anti_aliasing = false
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0nqut"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_0ac8c"]
 font = ExtResource("18_daekn")
@@ -319,174 +270,219 @@ theme_override_fonts/font = ExtResource("18_daekn")
 theme_override_font_sizes/font_size = 16
 text = "terminate run"
 
-[node name="EnergyMeter" type="ProgressBar" parent="CanvasLayer/Control" unique_id=1826835687]
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Control" unique_id=665963756]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 16
+
+[node name="TopLeft" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=1416656184 node_paths=PackedStringArray("energy_parent", "energy_label", "energy_bar", "energy_backup", "solar_status", "solar_parent", "charger_status", "charger_parent", "energy_drain_label", "backup_power_parent", "backup_power_bar", "time_spent_parent", "time_spent_label")]
+layout_mode = 2
+script = ExtResource("9_8ooxm")
+energy_parent = NodePath("EnergyBar")
+energy_label = NodePath("EnergyBar/Energy/HBoxContainer/Label")
+energy_bar = NodePath("EnergyBar/Control/EnergyMeter")
+energy_backup = NodePath("EnergyBar/Control/BackupMeter")
+solar_status = NodePath("EnergyBar/Control/EnergyMeter/Solar/Solar/Icon")
+solar_parent = NodePath("EnergyBar/Control/EnergyMeter/Solar")
+charger_status = NodePath("EnergyBar/Control/EnergyMeter/Charger/Charger/Icon")
+charger_parent = NodePath("EnergyBar/Control/EnergyMeter/Charger")
+energy_drain_label = NodePath("EnergyDrain/HBoxContainer/Label")
+backup_power_parent = NodePath("EnergyBar/Control/BackupMeter")
+backup_power_bar = NodePath("EnergyBar/Control/BackupMeter")
+time_spent_parent = NodePath("TimeSpent/HBoxContainer/Label")
+time_spent_label = NodePath("TimeSpent/HBoxContainer/Label")
+
+[node name="EnergyBar" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft" unique_id=331754240]
+layout_mode = 2
+
+[node name="Energy" type="PanelContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar" unique_id=1606099366]
+self_modulate = Color(0.8509804, 0.4509804, 0.41568628, 1)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = ExtResource("16_41ig8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Energy" unique_id=458282878]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Energy/HBoxContainer" unique_id=2103973497]
+layout_mode = 2
+texture = ExtResource("10_k0f34")
+expand_mode = 2
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Energy/HBoxContainer" unique_id=287958589]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "30"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Energy/HBoxContainer" unique_id=1875405557]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar" unique_id=684852947]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="BackupMeter" type="ProgressBar" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control" unique_id=251643177]
+self_modulate = Color(0.5411765, 0.7607843, 1, 1)
+show_behind_parent = true
 layout_mode = 1
-anchors_preset = -1
-offset_left = 122.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
 offset_top = 14.0
-offset_right = 383.6
-offset_bottom = 30.0
+offset_bottom = 5.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+theme_override_styles/background = SubResource("StyleBoxEmpty_r3vni")
+theme_override_styles/fill = ExtResource("16_41ig8")
+max_value = 60.0
+value = 38.24
+show_percentage = false
+
+[node name="EnergyMeter" type="ProgressBar" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control" unique_id=1826835687]
+self_modulate = Color(1, 0.77254903, 0.5411765, 1)
+clip_children = 2
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
 theme_override_styles/background = SubResource("StyleBoxEmpty_0nqut")
-theme_override_styles/fill = SubResource("StyleBoxFlat_y5hp0")
+theme_override_styles/fill = ExtResource("16_41ig8")
 max_value = 30.0
 step = 0.1
 value = 30.0
 allow_greater = true
 show_percentage = false
-script = ExtResource("9_8ooxm")
 
-[node name="EnergyStatuses" type="HBoxContainer" parent="CanvasLayer/Control/EnergyMeter" unique_id=1085916728]
+[node name="Solar" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter" unique_id=1375159188]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = -5
 
-[node name="Solar" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses" unique_id=1406698182]
-z_index = 6
+[node name="Control" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar" unique_id=770752939]
 layout_mode = 2
-texture = ExtResource("8_awsfj")
-stretch_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.7
 
-[node name="Charger" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyStatuses" unique_id=1100443342]
-z_index = 6
+[node name="Solar" type="MarginContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar" unique_id=2074285250]
 layout_mode = 2
-texture = ExtResource("9_r5t40")
-stretch_mode = 2
 
-[node name="Solar" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=1722151446]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_styles/background = SubResource("StyleBoxEmpty_insix")
-theme_override_styles/fill = SubResource("StyleBoxFlat_tguol")
-step = 1.0
-value = 30.0
-fill_mode = 1
-show_percentage = false
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar/Solar" unique_id=2069610264]
+custom_minimum_size = Vector2(2, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+color = Color(0.14509805, 0.14117648, 0.14117648, 1)
 
-[node name="Charger" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=753209119]
-layout_mode = 1
-anchors_preset = 9
-anchor_bottom = 1.0
-offset_right = 40.0
-grow_vertical = 2
-theme_override_styles/background = SubResource("StyleBoxEmpty_insix")
-theme_override_styles/fill = SubResource("StyleBoxFlat_mdm81")
-min_value = 1.0
-max_value = 1.0
-step = 1.0
-value = 1.0
-show_percentage = false
-
-[node name="EnergyLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter" unique_id=286010620]
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar/Solar" unique_id=517173985]
 z_index = 1
-layout_mode = 1
-anchors_preset = 9
-anchor_bottom = 1.0
-offset_left = -99.0
-offset_right = 6.0
-grow_vertical = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_ehodu")
-text = "30.0"
-horizontal_alignment = 1
-vertical_alignment = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("8_awsfj")
+stretch_mode = 3
 
-[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/EnergyLabel" unique_id=806334828]
+[node name="Control2" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar" unique_id=1612387745]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.3
+
+[node name="Charger" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter" unique_id=1441902158]
 layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.0625
+anchors_preset = 15
 anchor_right = 1.0
-anchor_bottom = 1.0625
-offset_left = 3.0
-offset_top = 3.0
-offset_right = -75.0
-offset_bottom = -3.0
+anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("10_k0f34")
-stretch_mode = 2
-metadata/_edit_use_anchors_ = true
 
-[node name="BackupBattery" type="ProgressBar" parent="CanvasLayer/Control/EnergyMeter" unique_id=251643177]
-layout_mode = 1
-anchors_preset = 2
-anchor_top = 1.0
-anchor_bottom = 1.0
-offset_left = -99.0
-offset_right = 221.0
-offset_bottom = 10.0
-grow_vertical = 0
-theme_override_styles/background = SubResource("StyleBoxEmpty_r3vni")
-theme_override_styles/fill = SubResource("StyleBoxFlat_obs6t")
-max_value = 20.0
-value = 15.0
-show_percentage = false
-script = ExtResource("8_fgev5")
-
-[node name="BackupIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/BackupBattery" unique_id=868075103]
-visible = false
-layout_mode = 1
-anchors_preset = 9
-anchor_bottom = 1.0
-offset_left = 6.0
-offset_right = 26.0
-grow_vertical = 2
-texture = ExtResource("12_bchvh")
-expand_mode = 2
-stretch_mode = 4
-metadata/_edit_use_anchors_ = true
-
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/EnergyMeter" unique_id=1839337669]
-layout_mode = 0
-offset_left = -99.0
-offset_top = 26.0
-offset_right = 6.0
-offset_bottom = 40.0
-theme_override_constants/separation = 2
-
-[node name="TimeSpentLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer" unique_id=145356008]
+[node name="Control" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger" unique_id=1034582063]
 layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_ecorn")
-text = "30s"
-horizontal_alignment = 1
+size_flags_horizontal = 3
 
-[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer/TimeSpentLabel" unique_id=1746705352]
-layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 4.0
-offset_top = -4.5
-offset_right = 13.0
-offset_bottom = 4.5
-grow_vertical = 2
+[node name="Charger" type="MarginContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger" unique_id=1839990235]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger/Charger" unique_id=996398934]
+custom_minimum_size = Vector2(2, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+color = Color(0.14509805, 0.14117648, 0.14117648, 1)
+
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger/Charger" unique_id=1567595815]
+z_index = 1
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("9_r5t40")
+stretch_mode = 3
+
+[node name="Control2" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger" unique_id=1393508761]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 6.0
+
+[node name="TimeSpent" type="PanelContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft" unique_id=2045349845]
+self_modulate = Color(0.29803923, 0.30588236, 0.3882353, 1)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = ExtResource("16_41ig8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/TimeSpent" unique_id=1202877984]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/TimeSpent/HBoxContainer" unique_id=1746705352]
+layout_mode = 2
 texture = ExtResource("21_hlwfy")
-stretch_mode = 2
+expand_mode = 2
+stretch_mode = 3
 
-[node name="EnergyDrainLabel" type="Label" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer" unique_id=2084329398]
+[node name="Label" type="Label" parent="CanvasLayer/Control/MarginContainer/TopLeft/TimeSpent/HBoxContainer" unique_id=145356008]
+custom_minimum_size = Vector2(50, 0)
 layout_mode = 2
-theme_override_styles/normal = SubResource("StyleBoxFlat_ecorn")
-text = "-1/s"
+text = "0:00"
 horizontal_alignment = 1
 
-[node name="EnergyIcon" type="TextureRect" parent="CanvasLayer/Control/EnergyMeter/VBoxContainer/EnergyDrainLabel" unique_id=1110968956]
-layout_mode = 1
-anchors_preset = 4
-anchor_top = 0.5
-anchor_bottom = 0.5
-offset_left = 4.0
-offset_top = -4.5
-offset_right = 13.0
-offset_bottom = 4.5
-grow_vertical = 2
+[node name="Spacer" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/TimeSpent/HBoxContainer" unique_id=685740330]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
+
+[node name="EnergyDrain" type="PanelContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft" unique_id=836869741]
+self_modulate = Color(0.29803923, 0.30588236, 0.3882353, 1)
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = ExtResource("16_41ig8")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyDrain" unique_id=1563474119]
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyDrain/HBoxContainer" unique_id=1799680045]
+layout_mode = 2
 texture = ExtResource("10_k0f34")
-stretch_mode = 2
+expand_mode = 2
+stretch_mode = 3
+
+[node name="Label" type="Label" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyDrain/HBoxContainer" unique_id=85963304]
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+text = "-1"
+horizontal_alignment = 1
+
+[node name="Spacer" type="Control" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyDrain/HBoxContainer" unique_id=147231062]
+custom_minimum_size = Vector2(8, 0)
+layout_mode = 2
 
 [node name="EndRunScreenControl" type="Control" parent="CanvasLayer/Control" unique_id=1169246083]
 layout_mode = 1

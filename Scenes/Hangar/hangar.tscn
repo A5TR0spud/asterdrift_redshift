@@ -1508,7 +1508,7 @@ position = Vector2(-544, 64)
 NAME = "Alternating Charger"
 DESCRIPTION = "If Solar Cell is active, the backup battery
 recharges at 1e/s, up to 20 energy.
-When energy is reduced below 5,
+When energy is reduced below 16.7%,
 backup power is rapidly converted in a
 2:1 ratio."
 INTERNAL_NAME = "ReverseCharger"

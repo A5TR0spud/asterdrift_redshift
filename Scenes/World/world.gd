@@ -1,21 +1,11 @@
 extends Node2D
 
 var MaxTime : float = 30.0
-var PowerDrain : float = 1.0
 
-@onready var energy_bar = $CanvasLayer/Control/EnergyMeter
-@onready var energy_label = $CanvasLayer/Control/EnergyMeter/EnergyLabel
-@onready var time_spent_label = $CanvasLayer/Control/EnergyMeter/VBoxContainer/TimeSpentLabel
-@onready var energy_drain_label = $CanvasLayer/Control/EnergyMeter/VBoxContainer/EnergyDrainLabel
 @onready var EndScreen = $CanvasLayer/Control/EndRunScreenControl
 @onready var Player = $Player
 @onready var KillButton = $CanvasLayer/Control/EndRunButton
 @onready var StatPanel = $CanvasLayer/Control/EndRunScreenControl/VBoxContainer/StatsPanel
-@onready var BackupShieldBar = $CanvasLayer/Control/EnergyMeter/BackupBattery
-@onready var SolarStatus = $CanvasLayer/Control/EnergyMeter/EnergyStatuses/Solar
-@onready var SolarIndicator = $CanvasLayer/Control/EnergyMeter/Solar
-@onready var ChargeStatus = $CanvasLayer/Control/EnergyMeter/EnergyStatuses/Charger
-@onready var ChargeIndicator = $CanvasLayer/Control/EnergyMeter/Charger
 @onready var DecorationSpawner = $DecorationSpawner
 var CollectableScene := preload("res://Scenes/World/Decoration/collectable.tscn")
 @onready var ResourceMonitor := $CanvasLayer/Control/Resources/Inventory/Run/ResourceCounter
@@ -35,10 +25,8 @@ var _oldPos: Vector2 = Vector2(0, 0)
 func _ready():
 	RunHandler.StartRun()
 	EndScreen.hide()
-	MaxTime = _getStartingEnergy()
+	MaxTime = Utils.get_starting_energy()
 	RunHandler.TimeLeft = MaxTime
-	energy_bar.max_value = MaxTime
-	energy_bar.size.x = MaxTime * 8
 	FarmedOrganics = 0
 	RTGEnergy = 0
 	_updateDisplay()
@@ -59,26 +47,11 @@ func _isStationInventoryVisible() -> bool:
 	b = b && UpgradesManager.LoadIsEnabled("MassDriver")
 	return b
 
-func _getStartingEnergy() -> float:
-	var s: float = 30
-	s += UpgradesManager.Load("ShipBattery")
-	return s
 
-func _getMaxEnergy() -> float:
-	var s: float = _getStartingEnergy()
-	s += 30.0 * UpgradesManager.Load("Overcharge")
-	return s
-
-func _getPowerDrainRampTime() -> float:
-	var s: float = _getStartingEnergy()
-	s += UpgradesManager.Load("Calibration") * 15.0
-	s += UpgradesManager.Load("SolarPanel") * 3.0
-	s += UpgradesManager.Load("RTG")
-	return s
 
 var _shouldReverseCharge: bool = false
 func _physics_process(delta):
-	PowerDrain = 1.0
+	RunHandler.power_drain = 1.0
 	
 	RunHandler.DistanceTravelled += _oldPos.distance_to(Player.global_position)
 	_oldPos = Player.global_position
@@ -90,7 +63,7 @@ func _physics_process(delta):
 		d = maxf(d - 0.5, 0.0)
 		d *= 2.0
 		d *= d
-		PowerDrain *= d + (1.0 - d) * idleDrain
+		RunHandler.power_drain *= d + (1.0 - d) * idleDrain
 	
 	if UpgradesManager.Load("Overclocking") > 0:
 		var overclockDrain: float = 0.75
@@ -99,7 +72,7 @@ func _physics_process(delta):
 		d = maxf(d - 0.2, 0.0)
 		d *= 1.25
 		d *= d
-		PowerDrain *= d + (1.0 - d) * overclockDrain
+		RunHandler.power_drain *= d + (1.0 - d) * overclockDrain
 	
 	if UpgradesManager.Load("RTG") > 0 && RTGEnergy < RunHandler.TimeSpent / 8.0 - 1:
 		RTGEnergy += 1
@@ -120,21 +93,19 @@ func _physics_process(delta):
 			NotificationsManager.SendTransformNotification(Materials.Mats.Clock, Materials.Mats.Organics, [Notification.Sources.DEMETER, Notification.Sources.HYDROPONIC])
 	
 	if RunHandler.TimeLeft > MaxTime * 0.7 && UpgradesManager.Load("SolarPanel") > 0:
-		PowerDrain *= 0.7
+		RunHandler.power_drain *= 0.7
 		if UpgradesManager.Load("ReverseCharger") > 0:
 			RunHandler.ChargeBackup(delta)
-		SolarStatus.show()
-		SolarIndicator.show()
+		RunHandler.solar_cell_active = true
 	else:
-		SolarStatus.hide()
-		SolarIndicator.hide()
-	ChargeIndicator.visible = RunHandler.BackupBattery > 0 && !_shouldReverseCharge && UpgradesManager.Load("ReverseCharger") > 0
-	if RunHandler.BackupBattery > 0 && RunHandler.TimeLeft <= 5 && UpgradesManager.Load("ReverseCharger") > 0:
+		RunHandler.solar_cell_active = false
+	RunHandler.reverse_charge_active = RunHandler.BackupBattery > 0 && !_shouldReverseCharge && UpgradesManager.Load("ReverseCharger") > 0
+	if RunHandler.BackupBattery > 0 && RunHandler.TimeLeft <= Utils.get_starting_energy() / 6.0 && UpgradesManager.Load("ReverseCharger") > 0:
 		_shouldReverseCharge = true
 	if RunHandler.TimeLeft >= MaxTime:
 		_shouldReverseCharge = false
 	if _shouldReverseCharge && RunHandler.BackupBattery > 0:
-		ChargeStatus.show()
+		RunHandler.reverse_charge_active = true
 		var _batteryToLose: float = 0
 		var _timeToAdd: float = 0
 		#its only +2 per second, because of the ratio and then -1 from time
@@ -149,19 +120,19 @@ func _physics_process(delta):
 	else:
 		_shouldReverseCharge = false
 	if !_shouldReverseCharge:
-		ChargeStatus.hide()
+		RunHandler.reverse_charge_active = false
 	if RunHandler.IsInRun():
-		if RunHandler.TimeLeft > _getMaxEnergy():
-			RunHandler.TimeLeft = _getMaxEnergy()
-		if RunHandler.TimeSpent > _getPowerDrainRampTime():
+		if RunHandler.TimeLeft > Utils.get_max_energy():
+			RunHandler.TimeLeft = Utils.get_max_energy()
+		if RunHandler.TimeSpent > Utils.get_power_drain_ramp_time():
 			var drainCoef: float = 0.1
 			if UpgradesManager.Load("TrophyEnergy") > 0:
 				drainCoef *= 0.25
-			PowerDrain += drainCoef * (RunHandler.TimeSpent - _getPowerDrainRampTime())
+			RunHandler.power_drain += drainCoef * (RunHandler.TimeSpent - Utils.get_power_drain_ramp_time())
 		var timeDrainCoef: float = 1
 		if UpgradesManager.Load("TrophyEnergy") > 0:
 			timeDrainCoef *= 0.75
-		RunHandler.TimeLeft -= delta * PowerDrain * timeDrainCoef
+		RunHandler.TimeLeft -= delta * RunHandler.power_drain * timeDrainCoef
 		RunHandler.TimeSpent += delta
 	else:
 		StopRun()
@@ -172,12 +143,6 @@ func _physics_process(delta):
 	_updateDisplay()
 	
 func _updateDisplay():
-	energy_bar.value = RunHandler.TimeLeft
-	var toDisplay : String = String.num(RunHandler.TimeLeft, 1).pad_decimals(1)
-	energy_label.text = toDisplay
-	time_spent_label.text = Utils.seconds_to_string(RunHandler.TimeSpent)
-	energy_drain_label.text = String.num(-PowerDrain, 1).pad_decimals(1)
-	
 	if UpgradesManager.Load("ResourceMonitor") > 0:
 		ResourceMonitor.Display = RunHandler.BayMats
 	BayCeramBar.value = RunHandler.BayMats.Ceramics

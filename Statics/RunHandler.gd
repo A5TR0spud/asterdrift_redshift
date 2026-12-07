@@ -4,6 +4,9 @@ class_name RunHandler
 static var BayMats: Materials
 static var StationMats: Materials
 static var _is_running : bool = false
+static var power_drain: float = 1
+static var solar_cell_active: bool = false
+static var reverse_charge_active: bool = false
 static var TimeLeft : float = 30.0
 static var TimeSpent: float = 0
 static var BackupBattery: float = 15:
@@ -100,10 +103,7 @@ static func StartRun() -> void:
 	_is_running = true
 	TimeSpent = 0.0
 	DistanceTravelled = 0.0
-	if UpgradesManager.Load("BackupShield"):
-		BackupBattery = 15
-	else:
-		BackupBattery = 0
+	BackupBattery = Utils.get_starting_backup()
 	if BayMats == null:
 		BayMats = Materials.new()
 	BayMats.SetAll(0, true)
@@ -143,5 +143,5 @@ static func ChargeBackup(amount: float) -> void:
 		BackupBattery = 0
 		return
 	BackupBattery += amount
-	if BackupBattery > 20:
-			BackupBattery = 20
+	if BackupBattery > Utils.get_max_backup():
+			BackupBattery = Utils.get_max_backup()

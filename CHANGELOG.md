@@ -9,8 +9,10 @@
 ### Changes
 
 * Updated Godot version from 4.4 to 4.7. Expect bugs
+* Adjusted some UI
 * Adjusted some sprites
 * Buffed Artemis x Apollo from 60% of Artemis' power to 100%
+* Alternating Charger now triggers at 16.67% instead of 5
 * Adjusted Core Forge price:
 	* 3 cores -> 0
 	* 32 metal -> 48
