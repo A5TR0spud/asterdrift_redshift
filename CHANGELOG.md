@@ -11,7 +11,7 @@
 * Updated Godot version from 4.4 to 4.7. Expect bugs
 * Adjusted some UI
 * Adjusted some sprites
-* Buffed Artemis x Apollo from 60% of Artemis' power to 100%
+* Buffed Apollo scaling 60% -> 100%
 * Alternating Charger now triggers at 16.67% instead of 5
 * Shield Projector is now a direct upgrade to Impact-Resistant Hull. Price of non-core materials halved.
 * Adjusted Core Forge price:
@@ -29,8 +29,9 @@
 	* 80 ceramic -> 64
 	* 3 cores -> 1
 	* Now also grants Furnace +1 energy generation
-* Buffed Upcycler:
-	* 250 conversions per core -> 200
+* Adjusted Upcycler:
+	* 7 pickups per conversion -> 12
+	* 250 conversions per core -> 64
 
 ### Fixes
 

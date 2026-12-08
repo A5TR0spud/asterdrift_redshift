@@ -930,7 +930,7 @@ Cost = SubResource("Resource_yhinj")
 [node name="ShipBattery" parent="Camera2D/TechTree/TopLeft/Power" unique_id=155418905 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(-128, -96)
 NAME = "On-Board Battery"
-DESCRIPTION = "Start every run with an additonal energy."
+DESCRIPTION = "Start every run with an additional energy."
 INTERNAL_NAME = "ShipBattery"
 SPRITE = ExtResource("13_rcs7n")
 PARENT_UPGRADE = NodePath("../../RCSThrust")
@@ -1344,8 +1344,7 @@ position = Vector2(-224, 160)
 NAME = "Apollo"
 DESCRIPTION = "Replaces lasers with an area of effect.
 Reduces range by 3u.
-Starts at 60% efficiency per beam, but splits
-effect between all objects in the area.
+Splits effect between all objects in the area.
 Negates reductive modifiers of Laser Array."
 INTERNAL_NAME = "Apollo"
 SPRITE = ExtResource("34_o3wij")
@@ -1613,10 +1612,10 @@ Cost = SubResource("Resource_to8ex")
 [node name="Upcycler" parent="Camera2D/TechTree/BottomRight/Farming" unique_id=401486757 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
 position = Vector2(352, 160)
 NAME = "Upcycler"
-DESCRIPTION = "Every 7th resource collected also collects
+DESCRIPTION = "Every 12th resource collected also collects
 a copy of the resource you have the least
 of in the bay.
-Every 200th activation instead converts the
+Every 64th activation instead converts the
 resource into a core."
 INTERNAL_NAME = "Upcycler"
 SPRITE = ExtResource("59_vay1v")

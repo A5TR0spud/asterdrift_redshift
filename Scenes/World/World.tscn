@@ -386,7 +386,7 @@ layout_mode = 2
 custom_minimum_size = Vector2(2, 0)
 layout_mode = 2
 size_flags_horizontal = 4
-color = Color(0.14509805, 0.14117648, 0.14117648, 1)
+color = Color(0.8509804, 0.4509804, 0.41568628, 1)
 
 [node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Solar/Solar" unique_id=517173985]
 z_index = 1
@@ -420,7 +420,7 @@ layout_mode = 2
 custom_minimum_size = Vector2(2, 0)
 layout_mode = 2
 size_flags_horizontal = 4
-color = Color(0.14509805, 0.14117648, 0.14117648, 1)
+color = Color(0.8509804, 0.4509804, 0.41568628, 1)
 
 [node name="Icon" type="TextureRect" parent="CanvasLayer/Control/MarginContainer/TopLeft/EnergyBar/Control/EnergyMeter/Charger/Charger" unique_id=1567595815]
 z_index = 1

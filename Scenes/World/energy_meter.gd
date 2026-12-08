@@ -26,7 +26,7 @@ func _ready():
 	energy_bar.max_value = Utils.get_starting_energy()
 	backup_power_bar.max_value = Utils.get_starting_backup()
 	solar_parent.visible = UpgradesManager.Load("SolarPanel") > 0
-	_refresh()
+	_refresh.call_deferred()
 
 func _refresh():
 	energy_bar.value = RunHandler.TimeLeft

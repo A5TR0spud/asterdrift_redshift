@@ -359,7 +359,7 @@ func _physics_process(delta) -> void:
 			var dir: Vector2 = ent.global_position - Player.global_position
 			dir = dir.normalized()
 			var pos: Vector2 = ent.global_position - dir * ent.Radius
-			var multiplier: float = 0.6
+			var multiplier: float = 1.0
 			if ARTEMIS:
 				multiplier = 1.0
 			var potency: float = multiplier * float(LASER_COUNT) / float(Entities.size())

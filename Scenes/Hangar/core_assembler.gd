@@ -46,4 +46,4 @@ static func GetTimePerCore() -> float:
 	return x
 
 static func get_upcycles_per_core() -> int:
-	return 200
+	return 64

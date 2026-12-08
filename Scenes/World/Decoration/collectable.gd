@@ -101,7 +101,7 @@ func _tryUpcycle(type: Materials.Mats, Sources: Array[Notification.Sources]) -> 
 		return false
 	var toReturn: bool = false
 	UpcyclerCount += 1
-	if UpcyclerCount % 7 == 0:
+	if UpcyclerCount % 12 == 0:
 		RunHandler.UpcyclerCount += 1
 		if RunHandler.UpcyclerCount >= CoreAssemblerClass.get_upcycles_per_core() && type != Materials.Mats.Components:
 			RunHandler.AddResource(Materials.Mats.Components)
