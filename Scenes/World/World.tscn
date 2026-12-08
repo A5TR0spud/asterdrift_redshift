@@ -277,7 +277,7 @@ offset_bottom = 40.0
 theme_override_constants/margin_left = 24
 theme_override_constants/margin_top = 16
 
-[node name="TopLeft" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=1416656184 node_paths=PackedStringArray("energy_parent", "energy_label", "energy_bar", "energy_backup", "solar_status", "solar_parent", "charger_status", "charger_parent", "energy_drain_label", "backup_power_parent", "backup_power_bar", "time_spent_parent", "time_spent_label")]
+[node name="TopLeft" type="VBoxContainer" parent="CanvasLayer/Control/MarginContainer" unique_id=1416656184 node_paths=PackedStringArray("energy_parent", "energy_label", "energy_bar", "energy_backup", "solar_status", "solar_parent", "charger_status", "charger_parent", "energy_drain_parent", "energy_drain_label", "backup_power_parent", "backup_power_bar", "time_spent_parent", "time_spent_label")]
 layout_mode = 2
 script = ExtResource("9_8ooxm")
 energy_parent = NodePath("EnergyBar")
@@ -288,10 +288,11 @@ solar_status = NodePath("EnergyBar/Control/EnergyMeter/Solar/Solar/Icon")
 solar_parent = NodePath("EnergyBar/Control/EnergyMeter/Solar")
 charger_status = NodePath("EnergyBar/Control/EnergyMeter/Charger/Charger/Icon")
 charger_parent = NodePath("EnergyBar/Control/EnergyMeter/Charger")
+energy_drain_parent = NodePath("EnergyDrain")
 energy_drain_label = NodePath("EnergyDrain/HBoxContainer/Label")
 backup_power_parent = NodePath("EnergyBar/Control/BackupMeter")
 backup_power_bar = NodePath("EnergyBar/Control/BackupMeter")
-time_spent_parent = NodePath("TimeSpent/HBoxContainer/Label")
+time_spent_parent = NodePath("TimeSpent")
 time_spent_label = NodePath("TimeSpent/HBoxContainer/Label")
 
 [node name="EnergyBar" type="HBoxContainer" parent="CanvasLayer/Control/MarginContainer/TopLeft" unique_id=331754240]

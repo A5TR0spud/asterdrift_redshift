@@ -43,6 +43,13 @@ mouse_cursor/custom_image="res://Cursor.png"
 
 folder_colors={
 "res://Assets/": "yellow",
+"res://Assets/Hangar/Upgrades/": "teal",
+"res://Assets/Hangar/Upgrades/Ceramic/": "yellow",
+"res://Assets/Hangar/Upgrades/Laser/": "pink",
+"res://Assets/Hangar/Upgrades/Meta/": "gray",
+"res://Assets/Hangar/Upgrades/Metal/": "blue",
+"res://Assets/Hangar/Upgrades/Organic/": "green",
+"res://Assets/Hangar/Upgrades/Synthetic/": "purple",
 "res://BUILDS/": "gray",
 "res://Scenes/": "blue",
 "res://Shaders/": "purple",

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://b4hhr78baxh8e" path="res://Scenes/Hangar/hangar.gd" id="1_pl6hy"]
 [ext_resource type="Script" uid="uid://yry1f825xbe4" path="res://Scenes/Hangar/control.gd" id="1_xd6br"]
-[ext_resource type="Texture2D" uid="uid://clodsahhwdpwl" path="res://Assets/Hangar/Upgrades/RotationSpeed0.png" id="2_4ahhh"]
+[ext_resource type="Texture2D" uid="uid://clodsahhwdpwl" path="res://Assets/Hangar/Upgrades/Ceramic/RotationSpeed0.png" id="2_4ahhh"]
 [ext_resource type="PackedScene" uid="uid://dl5fg1ej0bimi" path="res://Scenes/Utilities/ResourceScore/resource_counter.tscn" id="2_hd0wi"]
 [ext_resource type="Script" uid="uid://wlnccpxw05jh" path="res://Scenes/Hangar/tech_tree.gd" id="4_eifcx"]
 [ext_resource type="Script" uid="uid://dcs36b1pqptnh" path="res://Statics/Materials.gd" id="4_fiej8"]
@@ -11,86 +11,86 @@
 [ext_resource type="PackedScene" uid="uid://bb44a3o0sq4ge" path="res://Scenes/Hangar/UpgradeIcon/upgrade.tscn" id="4_r883k"]
 [ext_resource type="Script" uid="uid://cx3a6q832rbbw" path="res://Scenes/Hangar/core_assembler.gd" id="5_k7a2t"]
 [ext_resource type="Texture2D" uid="uid://bi6d4udy3pjya" path="res://Assets/Backdrops/BlueprintTile.png" id="5_s07eq"]
-[ext_resource type="Texture2D" uid="uid://ctu35osk4wl32" path="res://Assets/Hangar/Upgrades/RotationSpeed1.png" id="7_3ljve"]
-[ext_resource type="Texture2D" uid="uid://cxwkybickfaic" path="res://Assets/Hangar/Upgrades/Manipulator.png" id="8_7rt47"]
+[ext_resource type="Texture2D" uid="uid://ctu35osk4wl32" path="res://Assets/Hangar/Upgrades/Ceramic/RotationSpeed1.png" id="7_3ljve"]
+[ext_resource type="Texture2D" uid="uid://cxwkybickfaic" path="res://Assets/Hangar/Upgrades/Synthetic/Manipulator.png" id="8_7rt47"]
 [ext_resource type="Texture2D" uid="uid://cs5sstr58w78w" path="res://Assets/Hints/ShiftWASD.png" id="9_3ncyr"]
-[ext_resource type="Texture2D" uid="uid://ycs5jlgpof0s" path="res://Assets/Hangar/Upgrades/XLSpool.png" id="9_palqs"]
-[ext_resource type="Texture2D" uid="uid://dvtjvjymygrxc" path="res://Assets/Hangar/Upgrades/HookPropel.png" id="10_hm2a6"]
-[ext_resource type="Texture2D" uid="uid://byxrkxkgaa85w" path="res://Assets/Hangar/Upgrades/Booster.png" id="10_uhh3a"]
-[ext_resource type="Texture2D" uid="uid://cywubvjk72818" path="res://Assets/Hangar/Upgrades/MovementMode.png" id="11_epu5w"]
-[ext_resource type="Texture2D" uid="uid://dpawtsvssygqv" path="res://Assets/Hangar/Upgrades/RapidWinch.png" id="11_l2t6d"]
+[ext_resource type="Texture2D" uid="uid://ycs5jlgpof0s" path="res://Assets/Hangar/Upgrades/Synthetic/XLSpool.png" id="9_palqs"]
+[ext_resource type="Texture2D" uid="uid://dvtjvjymygrxc" path="res://Assets/Hangar/Upgrades/Synthetic/HookPropel.png" id="10_hm2a6"]
+[ext_resource type="Texture2D" uid="uid://byxrkxkgaa85w" path="res://Assets/Hangar/Upgrades/Ceramic/Booster.png" id="10_uhh3a"]
+[ext_resource type="Texture2D" uid="uid://cywubvjk72818" path="res://Assets/Hangar/Upgrades/Ceramic/MovementMode.png" id="11_epu5w"]
+[ext_resource type="Texture2D" uid="uid://dpawtsvssygqv" path="res://Assets/Hangar/Upgrades/Synthetic/RapidWinch.png" id="11_l2t6d"]
 [ext_resource type="Texture2D" uid="uid://8pd8bx213stc" path="res://Assets/Hangar/Upgrades/CameraMode.png" id="12_lle25"]
 [ext_resource type="Texture2D" uid="uid://ijo3yry5je3j" path="res://Assets/Hangar/Upgrades/Metal/AbrRes.png" id="12_sjd7r"]
 [ext_resource type="Texture2D" uid="uid://hsit4gva755d" path="res://Assets/Hangar/Upgrades/Metal/BluntRes.png" id="13_h35e1"]
-[ext_resource type="Texture2D" uid="uid://bn6o40cupg1o1" path="res://Assets/Hangar/Upgrades/ShipBattery.png" id="13_rcs7n"]
-[ext_resource type="Texture2D" uid="uid://dutsmcqx7yk7g" path="res://Assets/Hangar/Upgrades/Electromagnet.png" id="14_82eng"]
-[ext_resource type="Texture2D" uid="uid://cvsqkbund7mg7" path="res://Assets/Hangar/Upgrades/Stage0.png" id="14_ddjc3"]
-[ext_resource type="Texture2D" uid="uid://cl34t2an2880e" path="res://Assets/Hangar/Upgrades/Metal/Laser/PhotonCannon.png" id="14_i2e82"]
-[ext_resource type="Texture2D" uid="uid://b23mswn5frmq1" path="res://Assets/Hangar/Upgrades/Metal/Laser/SmartPhoton.png" id="15_vtpn8"]
-[ext_resource type="Texture2D" uid="uid://irjdq2ru1h05" path="res://Assets/Hangar/Upgrades/Metal/Laser/HeavyLaser.png" id="16_2gfpv"]
-[ext_resource type="Texture2D" uid="uid://dtsoygs7q2w3s" path="res://Assets/Hangar/Upgrades/Metal/Laser/DualLaser.png" id="17_06lla"]
-[ext_resource type="Texture2D" uid="uid://dggf2ns8ak2mc" path="res://Assets/Hangar/Upgrades/Metal/Laser/MiningLaser.png" id="18_j10x7"]
-[ext_resource type="Texture2D" uid="uid://bdamh8jmdmivj" path="res://Assets/Hangar/Upgrades/Overcharge.png" id="19_pp0li"]
-[ext_resource type="Texture2D" uid="uid://u4jg76311k4w" path="res://Assets/Hangar/Upgrades/SolarPanel.png" id="19_u4yan"]
-[ext_resource type="Texture2D" uid="uid://hfdd0xhc1de4" path="res://Assets/Hangar/Upgrades/Overclock.png" id="20_2ccpa"]
-[ext_resource type="Texture2D" uid="uid://bkhf6dlxxhsdn" path="res://Assets/Hangar/Upgrades/Dish.png" id="21_5xmpu"]
-[ext_resource type="Texture2D" uid="uid://vpmx02itga3h" path="res://Assets/Hangar/Upgrades/Idle.png" id="21_wec62"]
-[ext_resource type="Texture2D" uid="uid://c088dm6cly5g6" path="res://Assets/Hangar/Upgrades/IonDrive.png" id="22_lnnfh"]
-[ext_resource type="Texture2D" uid="uid://cqg3hip1oekg3" path="res://Assets/Hangar/Upgrades/Metal/Laser/AttractorNeedle.png" id="23_pbsqd"]
-[ext_resource type="Texture2D" uid="uid://ctjpa030elrj7" path="res://Assets/Hangar/Upgrades/InertialDrive.png" id="23_yvg6k"]
-[ext_resource type="Texture2D" uid="uid://dx5nf6ai6rmwn" path="res://Assets/Hangar/Upgrades/GimbalDrive.png" id="24_6huye"]
-[ext_resource type="Texture2D" uid="uid://ukvjlqahx3t2" path="res://Assets/Hangar/Upgrades/Metal/Laser/LaserArray.png" id="24_hjrx4"]
-[ext_resource type="Texture2D" uid="uid://cqjysa3i06yd0" path="res://Assets/Hangar/Upgrades/StasisBay.png" id="25_6kat8"]
-[ext_resource type="Texture2D" uid="uid://bo7klbmjfd310" path="res://Assets/Hangar/Upgrades/LookAhead.png" id="25_8ow2g"]
-[ext_resource type="Texture2D" uid="uid://01gydppvyd48" path="res://Assets/Hangar/Upgrades/BlackHoleDrive.png" id="25_12ib6"]
-[ext_resource type="Texture2D" uid="uid://c6hbwa5nea0ru" path="res://Assets/Hangar/Upgrades/Metal/Laser/StrongLaser.png" id="26_jgp56"]
-[ext_resource type="Texture2D" uid="uid://cbnllmem4iocm" path="res://Assets/Hangar/Upgrades/TractorBay.png" id="26_weqmt"]
-[ext_resource type="Texture2D" uid="uid://c7rv3bfw1b6xv" path="res://Assets/Hangar/Upgrades/Metal/Laser/SpareBattery.png" id="28_2f4oq"]
-[ext_resource type="Texture2D" uid="uid://bu14fv7k0h6qb" path="res://Assets/Hangar/Upgrades/Calibration.png" id="28_eud44"]
-[ext_resource type="Texture2D" uid="uid://cdrk6x4utgbsk" path="res://Assets/Hangar/Upgrades/TrophyEnergy.png" id="29_3wbvv"]
-[ext_resource type="Texture2D" uid="uid://cn74d11hdi4on" path="res://Assets/Hangar/Upgrades/RTG.png" id="29_y2n1i"]
+[ext_resource type="Texture2D" uid="uid://bn6o40cupg1o1" path="res://Assets/Hangar/Upgrades/Ceramic/ShipBattery.png" id="13_rcs7n"]
+[ext_resource type="Texture2D" uid="uid://dutsmcqx7yk7g" path="res://Assets/Hangar/Upgrades/Synthetic/Electromagnet.png" id="14_82eng"]
+[ext_resource type="Texture2D" uid="uid://cvsqkbund7mg7" path="res://Assets/Hangar/Upgrades/Ceramic/Stage0.png" id="14_ddjc3"]
+[ext_resource type="Texture2D" uid="uid://cl34t2an2880e" path="res://Assets/Hangar/Upgrades/Laser/PhotonCannon.png" id="14_i2e82"]
+[ext_resource type="Texture2D" uid="uid://b23mswn5frmq1" path="res://Assets/Hangar/Upgrades/Laser/SmartPhoton.png" id="15_vtpn8"]
+[ext_resource type="Texture2D" uid="uid://irjdq2ru1h05" path="res://Assets/Hangar/Upgrades/Laser/HeavyLaser.png" id="16_2gfpv"]
+[ext_resource type="Texture2D" uid="uid://dtsoygs7q2w3s" path="res://Assets/Hangar/Upgrades/Laser/DualLaser.png" id="17_06lla"]
+[ext_resource type="Texture2D" uid="uid://dggf2ns8ak2mc" path="res://Assets/Hangar/Upgrades/Laser/MiningLaser.png" id="18_j10x7"]
+[ext_resource type="Texture2D" uid="uid://bdamh8jmdmivj" path="res://Assets/Hangar/Upgrades/Ceramic/Overcharge.png" id="19_pp0li"]
+[ext_resource type="Texture2D" uid="uid://u4jg76311k4w" path="res://Assets/Hangar/Upgrades/Ceramic/SolarPanel.png" id="19_u4yan"]
+[ext_resource type="Texture2D" uid="uid://hfdd0xhc1de4" path="res://Assets/Hangar/Upgrades/Ceramic/Overclock.png" id="20_2ccpa"]
+[ext_resource type="Texture2D" uid="uid://bkhf6dlxxhsdn" path="res://Assets/Hangar/Upgrades/Ceramic/Dish.png" id="21_5xmpu"]
+[ext_resource type="Texture2D" uid="uid://vpmx02itga3h" path="res://Assets/Hangar/Upgrades/Ceramic/Idle.png" id="21_wec62"]
+[ext_resource type="Texture2D" uid="uid://c088dm6cly5g6" path="res://Assets/Hangar/Upgrades/Ceramic/IonDrive.png" id="22_lnnfh"]
+[ext_resource type="Texture2D" uid="uid://cqg3hip1oekg3" path="res://Assets/Hangar/Upgrades/Laser/AttractorNeedle.png" id="23_pbsqd"]
+[ext_resource type="Texture2D" uid="uid://ctjpa030elrj7" path="res://Assets/Hangar/Upgrades/Ceramic/InertialDrive.png" id="23_yvg6k"]
+[ext_resource type="Texture2D" uid="uid://dx5nf6ai6rmwn" path="res://Assets/Hangar/Upgrades/Ceramic/GimbalDrive.png" id="24_6huye"]
+[ext_resource type="Texture2D" uid="uid://ukvjlqahx3t2" path="res://Assets/Hangar/Upgrades/Laser/LaserArray.png" id="24_hjrx4"]
+[ext_resource type="Texture2D" uid="uid://cqjysa3i06yd0" path="res://Assets/Hangar/Upgrades/Synthetic/StasisBay.png" id="25_6kat8"]
+[ext_resource type="Texture2D" uid="uid://bo7klbmjfd310" path="res://Assets/Hangar/Upgrades/Organic/LookAhead.png" id="25_8ow2g"]
+[ext_resource type="Texture2D" uid="uid://01gydppvyd48" path="res://Assets/Hangar/Upgrades/Ceramic/BlackHoleDrive.png" id="25_12ib6"]
+[ext_resource type="Texture2D" uid="uid://c6hbwa5nea0ru" path="res://Assets/Hangar/Upgrades/Laser/StrongLaser.png" id="26_jgp56"]
+[ext_resource type="Texture2D" uid="uid://cbnllmem4iocm" path="res://Assets/Hangar/Upgrades/Synthetic/TractorBay.png" id="26_weqmt"]
+[ext_resource type="Texture2D" uid="uid://c7rv3bfw1b6xv" path="res://Assets/Hangar/Upgrades/Laser/SpareBattery.png" id="28_2f4oq"]
+[ext_resource type="Texture2D" uid="uid://bu14fv7k0h6qb" path="res://Assets/Hangar/Upgrades/Ceramic/Calibration.png" id="28_eud44"]
+[ext_resource type="Texture2D" uid="uid://cdrk6x4utgbsk" path="res://Assets/Hangar/Upgrades/Ceramic/TrophyEnergy.png" id="29_3wbvv"]
+[ext_resource type="Texture2D" uid="uid://cn74d11hdi4on" path="res://Assets/Hangar/Upgrades/Ceramic/RTG.png" id="29_y2n1i"]
 [ext_resource type="Texture2D" uid="uid://dapf642xwu2ux" path="res://Assets/Hangar/Upgrades/Metal/EnergyShield.png" id="32_8q8er"]
 [ext_resource type="Texture2D" uid="uid://jbivjs0ivs7a" path="res://Assets/Hangar/Upgrades/Metal/ShieldCharge.png" id="33_4v4tu"]
 [ext_resource type="Texture2D" uid="uid://jm8cdtguwlmt" path="res://Assets/Hangar/Upgrades/Metal/ChargedShield.png" id="34_h0tj1"]
-[ext_resource type="Texture2D" uid="uid://povgcvf0pe2w" path="res://Assets/Hangar/Upgrades/Metal/Laser/Apollo.png" id="34_o3wij"]
-[ext_resource type="Texture2D" uid="uid://cg8nfm2x5ff0c" path="res://Assets/Hangar/Upgrades/Metal/Laser/TractorBeam.png" id="35_3wp7d"]
-[ext_resource type="Texture2D" uid="uid://dacd3mqr77x8y" path="res://Assets/Hangar/Upgrades/BiggerCoil.png" id="36_bvntg"]
-[ext_resource type="Texture2D" uid="uid://c8s2r5jhf2ttq" path="res://Assets/Hangar/Upgrades/Radar.png" id="37_52wf2"]
-[ext_resource type="Texture2D" uid="uid://cksxwx0mei4cf" path="res://Assets/Hangar/Upgrades/StrongerCoil.png" id="37_lkxls"]
-[ext_resource type="Texture2D" uid="uid://wh0lqw7p3wct" path="res://Assets/Hangar/Upgrades/CoreAssembler.png" id="39_25wo3"]
-[ext_resource type="Texture2D" uid="uid://c8gyxp6tehn6d" path="res://Assets/Hangar/Upgrades/Metal/Laser/Artemis.png" id="41_f8evi"]
+[ext_resource type="Texture2D" uid="uid://povgcvf0pe2w" path="res://Assets/Hangar/Upgrades/Laser/Apollo.png" id="34_o3wij"]
+[ext_resource type="Texture2D" uid="uid://cg8nfm2x5ff0c" path="res://Assets/Hangar/Upgrades/Laser/StrongTractorBeam.png" id="35_3wp7d"]
+[ext_resource type="Texture2D" uid="uid://dacd3mqr77x8y" path="res://Assets/Hangar/Upgrades/Synthetic/BiggerCoil.png" id="36_bvntg"]
+[ext_resource type="Texture2D" uid="uid://c8s2r5jhf2ttq" path="res://Assets/Hangar/Upgrades/Synthetic/Radar.png" id="37_52wf2"]
+[ext_resource type="Texture2D" uid="uid://cksxwx0mei4cf" path="res://Assets/Hangar/Upgrades/Organic/StrongerCoil.png" id="37_lkxls"]
+[ext_resource type="Texture2D" uid="uid://wh0lqw7p3wct" path="res://Assets/Hangar/Upgrades/Organic/CoreAssembler.png" id="39_25wo3"]
+[ext_resource type="Texture2D" uid="uid://c8gyxp6tehn6d" path="res://Assets/Hangar/Upgrades/Laser/Artemis.png" id="41_f8evi"]
 [ext_resource type="Script" uid="uid://de26uchph5o7y" path="res://Scenes/Hangar/ui.gd" id="42_h2q48"]
 [ext_resource type="Texture2D" uid="uid://d4e1bkjul6amk" path="res://Assets/Hangar/Upgrades/Metal/Fuse.png" id="42_whiub"]
-[ext_resource type="Texture2D" uid="uid://cev52xxb50l2v" path="res://Assets/Hangar/Upgrades/Metal/Laser/ExtraLaser.png" id="43_hkvbo"]
+[ext_resource type="Texture2D" uid="uid://cev52xxb50l2v" path="res://Assets/Hangar/Upgrades/Laser/ExtraLaser.png" id="43_hkvbo"]
 [ext_resource type="Texture2D" uid="uid://cley641x2bt1r" path="res://Assets/Hangar/Upgrades/Metal/ReverseCharger.png" id="43_qb64a"]
-[ext_resource type="Texture2D" uid="uid://d28bg46e76hyd" path="res://Assets/Hangar/Upgrades/BiggerBay.png" id="47_2jjq7"]
-[ext_resource type="Texture2D" uid="uid://c6ij8htsqiq6t" path="res://Assets/Hangar/Upgrades/BERTHA.png" id="48_h3qmq"]
-[ext_resource type="Texture2D" uid="uid://b5f6s2l1gbwj1" path="res://Assets/Hangar/Upgrades/SplitBay.png" id="49_05lkl"]
-[ext_resource type="Texture2D" uid="uid://cuj3o7e7acbec" path="res://Assets/Hangar/Upgrades/Hydroponics.png" id="49_ygbwp"]
-[ext_resource type="Texture2D" uid="uid://c7eg2xak1fh20" path="res://Assets/Hangar/Upgrades/MassDriver.png" id="50_emct2"]
-[ext_resource type="Texture2D" uid="uid://dij5wogx1t380" path="res://Assets/Hangar/Upgrades/Processor.png" id="52_8wr0w"]
-[ext_resource type="Texture2D" uid="uid://d2bgho5pxcpjj" path="res://Assets/Hangar/Upgrades/Metal/Laser/Targetting/CursorOverride.png" id="53_3ch7m"]
-[ext_resource type="Texture2D" uid="uid://cc5r121ta6sp3" path="res://Assets/Hangar/Upgrades/Combustor.png" id="53_hxchu"]
-[ext_resource type="Texture2D" uid="uid://d3co77d71fwlt" path="res://Assets/Hangar/Upgrades/Composter.png" id="54_lrwy8"]
-[ext_resource type="Texture2D" uid="uid://cpody4d87hiwm" path="res://Assets/Hangar/Upgrades/Metal/Laser/Targetting/FocusFire.png" id="58_4ay4i"]
-[ext_resource type="Texture2D" uid="uid://c6ndxo4borumr" path="res://Assets/Hangar/Upgrades/Recycler.png" id="58_dxmc4"]
-[ext_resource type="Texture2D" uid="uid://bysegj7pu72rm" path="res://Assets/Hangar/Upgrades/StatusMonitor.png" id="59_4b4q2"]
-[ext_resource type="Texture2D" uid="uid://kv5qlp478v4p" path="res://Assets/Hangar/Upgrades/Upcycler.png" id="59_vay1v"]
-[ext_resource type="Texture2D" uid="uid://8j0iubm5lynj" path="res://Assets/Hangar/Upgrades/ResourceChangelog.png" id="60_4i2hb"]
-[ext_resource type="Texture2D" uid="uid://djx5k7qt0x2rs" path="res://Assets/Hangar/Upgrades/Dynamo.png" id="60_l6rli"]
+[ext_resource type="Texture2D" uid="uid://d28bg46e76hyd" path="res://Assets/Hangar/Upgrades/Synthetic/BiggerBay.png" id="47_2jjq7"]
+[ext_resource type="Texture2D" uid="uid://c6ij8htsqiq6t" path="res://Assets/Hangar/Upgrades/Synthetic/BERTHA.png" id="48_h3qmq"]
+[ext_resource type="Texture2D" uid="uid://b5f6s2l1gbwj1" path="res://Assets/Hangar/Upgrades/Synthetic/SplitBay.png" id="49_05lkl"]
+[ext_resource type="Texture2D" uid="uid://cuj3o7e7acbec" path="res://Assets/Hangar/Upgrades/Organic/Hydroponics.png" id="49_ygbwp"]
+[ext_resource type="Texture2D" uid="uid://c7eg2xak1fh20" path="res://Assets/Hangar/Upgrades/Synthetic/MassDriver.png" id="50_emct2"]
+[ext_resource type="Texture2D" uid="uid://dij5wogx1t380" path="res://Assets/Hangar/Upgrades/Organic/Processor.png" id="52_8wr0w"]
+[ext_resource type="Texture2D" uid="uid://d2bgho5pxcpjj" path="res://Assets/Hangar/Upgrades/Laser/Targetting/CursorOverride.png" id="53_3ch7m"]
+[ext_resource type="Texture2D" uid="uid://cc5r121ta6sp3" path="res://Assets/Hangar/Upgrades/Organic/Combustor.png" id="53_hxchu"]
+[ext_resource type="Texture2D" uid="uid://d3co77d71fwlt" path="res://Assets/Hangar/Upgrades/Organic/Composter.png" id="54_lrwy8"]
+[ext_resource type="Texture2D" uid="uid://cpody4d87hiwm" path="res://Assets/Hangar/Upgrades/Laser/Targetting/FocusFire.png" id="58_4ay4i"]
+[ext_resource type="Texture2D" uid="uid://c6ndxo4borumr" path="res://Assets/Hangar/Upgrades/Organic/Recycler.png" id="58_dxmc4"]
+[ext_resource type="Texture2D" uid="uid://bysegj7pu72rm" path="res://Assets/Hangar/Upgrades/Organic/StatusMonitor.png" id="59_4b4q2"]
+[ext_resource type="Texture2D" uid="uid://kv5qlp478v4p" path="res://Assets/Hangar/Upgrades/Organic/Upcycler.png" id="59_vay1v"]
+[ext_resource type="Texture2D" uid="uid://8j0iubm5lynj" path="res://Assets/Hangar/Upgrades/Synthetic/ResourceChangelog.png" id="60_4i2hb"]
+[ext_resource type="Texture2D" uid="uid://djx5k7qt0x2rs" path="res://Assets/Hangar/Upgrades/Organic/Dynamo.png" id="60_l6rli"]
 [ext_resource type="Texture2D" uid="uid://bx02d6tpqgpqc" path="res://Assets/Hangar/Upgrades/Metal/Tesla.png" id="60_tyfau"]
-[ext_resource type="Texture2D" uid="uid://drd4f73hvwudq" path="res://Assets/Hangar/Upgrades/ResourceMonitor.png" id="61_1lmmb"]
-[ext_resource type="Texture2D" uid="uid://ddj5s2ecivi1d" path="res://Assets/Hangar/Upgrades/Metal/Laser/Targetting/ResourcePriority.png" id="61_iog5w"]
-[ext_resource type="Texture2D" uid="uid://buk3ggom1v5tj" path="res://Assets/Hangar/Upgrades/Metal/Laser/Targetting/TargetPrioritySmart.png" id="66_egsts"]
-[ext_resource type="Texture2D" uid="uid://dv68arsrmso82" path="res://Assets/Hangar/Upgrades/Kiln.png" id="70_3jmie"]
-[ext_resource type="Texture2D" uid="uid://bv450k00ppwgd" path="res://Assets/Hangar/Upgrades/Anvil.png" id="71_o21ao"]
-[ext_resource type="Texture2D" uid="uid://y7v7rhgcoxgc" path="res://Assets/Hangar/Upgrades/Demeter.png" id="72_q3grg"]
-[ext_resource type="Texture2D" uid="uid://81nu82cqlylw" path="res://Assets/Hangar/Upgrades/Scrapper.png" id="72_qsqx7"]
-[ext_resource type="Texture2D" uid="uid://cu8ms7ebsdoxm" path="res://Assets/Hangar/Upgrades/Forge.png" id="73_4ydo1"]
-[ext_resource type="Texture2D" uid="uid://bh25gstmcr01g" path="res://Assets/Hangar/Upgrades/SwiftAssembler.png" id="76_1obe8"]
-[ext_resource type="Texture2D" uid="uid://cld13ua4o7qj1" path="res://Assets/Hangar/Upgrades/CoreForge.png" id="76_awfuo"]
-[ext_resource type="Texture2D" uid="uid://cdn0o53tq707s" path="res://Assets/Hangar/Upgrades/Press.png" id="77_x60do"]
-[ext_resource type="Texture2D" uid="uid://ckfhwuum7la0y" path="res://Assets/Hangar/Upgrades/BorealisStation.png" id="91_xsyma"]
+[ext_resource type="Texture2D" uid="uid://drd4f73hvwudq" path="res://Assets/Hangar/Upgrades/Synthetic/ResourceMonitor.png" id="61_1lmmb"]
+[ext_resource type="Texture2D" uid="uid://ddj5s2ecivi1d" path="res://Assets/Hangar/Upgrades/Laser/Targetting/ResourcePriority.png" id="61_iog5w"]
+[ext_resource type="Texture2D" uid="uid://buk3ggom1v5tj" path="res://Assets/Hangar/Upgrades/Laser/Targetting/TargetPrioritySmart.png" id="66_egsts"]
+[ext_resource type="Texture2D" uid="uid://dv68arsrmso82" path="res://Assets/Hangar/Upgrades/Organic/Kiln.png" id="70_3jmie"]
+[ext_resource type="Texture2D" uid="uid://bv450k00ppwgd" path="res://Assets/Hangar/Upgrades/Organic/Anvil.png" id="71_o21ao"]
+[ext_resource type="Texture2D" uid="uid://y7v7rhgcoxgc" path="res://Assets/Hangar/Upgrades/Organic/Demeter.png" id="72_q3grg"]
+[ext_resource type="Texture2D" uid="uid://81nu82cqlylw" path="res://Assets/Hangar/Upgrades/Organic/Scrapper.png" id="72_qsqx7"]
+[ext_resource type="Texture2D" uid="uid://cu8ms7ebsdoxm" path="res://Assets/Hangar/Upgrades/Organic/Forge.png" id="73_4ydo1"]
+[ext_resource type="Texture2D" uid="uid://bh25gstmcr01g" path="res://Assets/Hangar/Upgrades/Organic/SwiftAssembler.png" id="76_1obe8"]
+[ext_resource type="Texture2D" uid="uid://cld13ua4o7qj1" path="res://Assets/Hangar/Upgrades/Organic/CoreForge.png" id="76_awfuo"]
+[ext_resource type="Texture2D" uid="uid://cdn0o53tq707s" path="res://Assets/Hangar/Upgrades/Organic/Press.png" id="77_x60do"]
+[ext_resource type="Texture2D" uid="uid://ckfhwuum7la0y" path="res://Assets/Hangar/Upgrades/Organic/BorealisStation.png" id="91_xsyma"]
 
 [sub_resource type="Resource" id="Resource_07tjk"]
 resource_local_to_scene = true
@@ -430,8 +430,8 @@ script = ExtResource("4_fiej8")
 [sub_resource type="Resource" id="Resource_1s2c7"]
 resource_local_to_scene = true
 script = ExtResource("4_fiej8")
-Metals = 24
-Synthetics = 8
+Metals = 12
+Synthetics = 4
 Components = 1
 
 [sub_resource type="Resource" id="Resource_kjgy2"]
@@ -1143,7 +1143,7 @@ Cost = SubResource("Resource_nh5bq")
 position = Vector2(64, -288)
 NAME = "Juniper Beam"
 DESCRIPTION = "The needle laser applies a resistance to
-avoid gravity-assisting resources.
+avoid flinging resources.
 Attraction to resources is increased to 200%.
 Mining speed is multiplied by 120%."
 INTERNAL_NAME = "BetterTractorNeedle"
@@ -1248,7 +1248,7 @@ Cost = SubResource("Resource_errl6")
 [node name="Laser" type="Node2D" parent="Camera2D/TechTree/BottomLeft" unique_id=1814384501]
 
 [node name="PhotonCannon" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1092357686 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-160, 96)
+position = Vector2(-32, 96)
 NAME = "Needle Laser"
 DESCRIPTION = "Okay for asteroid persuasion, but not much else.
 Aimed with mouse. LMB to fire.
@@ -1259,7 +1259,7 @@ PARENT_UPGRADE = NodePath("../../BluntRes")
 Cost = SubResource("Resource_c61pu")
 
 [node name="AutoPhoton" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=190676344 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-224, 96)
+position = Vector2(-96, 96)
 NAME = "LiDAR Auto-Targetting"
 DESCRIPTION = "Automatically aims and fires the needle laser at the
 nearest applicable object in range."
@@ -1269,7 +1269,7 @@ PARENT_UPGRADE = NodePath("../PhotonCannon")
 Cost = SubResource("Resource_7y1sd")
 
 [node name="HeavyLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1703618212 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-96, 160)
+position = Vector2(-32, 160)
 NAME = "Heavy-Duty Laser"
 DESCRIPTION = "Triples the knockback effects of the needle laser."
 INTERNAL_NAME = "HeavyLaser"
@@ -1278,7 +1278,7 @@ PARENT_UPGRADE = NodePath("../PhotonCannon")
 Cost = SubResource("Resource_nfwj4")
 
 [node name="DoubleLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1193890122 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-224, 160)
+position = Vector2(-160, 160)
 NAME = "Akimbo"
 DESCRIPTION = "Double the lasers, double the power!
 The second laser aims at the farthest object."
@@ -1288,7 +1288,7 @@ PARENT_UPGRADE = NodePath("../AutoPhoton")
 Cost = SubResource("Resource_btb2h")
 
 [node name="LaserArray" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=736046153 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-224, 224)
+position = Vector2(-184, 224)
 NAME = "Laser Array"
 DESCRIPTION = "Refracts 2 lasers into 4!
 Targets the closest, farthest, slowest, and fastest objects in range.
@@ -1301,7 +1301,7 @@ PARENT_UPGRADE = NodePath("../DoubleLaser")
 Cost = SubResource("Resource_h71cb")
 
 [node name="StrongLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1345508007 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-96, 224)
+position = Vector2(-32, 224)
 NAME = "Military-Grade Laser"
 DESCRIPTION = "Quadruples the damage output.
 The knockback of the laser is doubled in strength.
@@ -1312,7 +1312,7 @@ PARENT_UPGRADE = NodePath("../HeavyLaser")
 Cost = SubResource("Resource_6b85q")
 
 [node name="SpareBattery" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1379785243 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-288, 96)
+position = Vector2(-160, 96)
 NAME = "Spare Battery"
 DESCRIPTION = "Increases laser range by +1 unit."
 INTERNAL_NAME = "SpareBattery"
@@ -1322,7 +1322,7 @@ MAX_LEVEL = 2
 Cost = SubResource("Resource_8465h")
 
 [node name="Artemis" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=14269225 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-160, 224)
+position = Vector2(-136, 224)
 NAME = "Artemis"
 DESCRIPTION = "Doubles the knockback of the laser.
 Doubles the damage of the laser.
@@ -1340,7 +1340,7 @@ HIDE_WITHOUT_PARENT = true
 Cost = SubResource("Resource_ynw4o")
 
 [node name="Apollo" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=928345645 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(-288, 224)
+position = Vector2(-224, 160)
 NAME = "Apollo"
 DESCRIPTION = "Replaces lasers with an area of effect.
 Reduces range by 3u.
@@ -1355,7 +1355,7 @@ HIDE_WITHOUT_PARENT = true
 Cost = SubResource("Resource_c8c21")
 
 [node name="ExtraLaser" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=205462012 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-224, 288)
+position = Vector2(-232, 224)
 NAME = "Godrays"
 DESCRIPTION = "+1 laser.
 The 5th laser focuses on an arbitrary object.
@@ -1369,7 +1369,7 @@ MAX_LEVEL = 4
 Cost = SubResource("Resource_dgs0t")
 
 [node name="CursorOverride" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1919093022 node_paths=PackedStringArray("PARENT_UPGRADE", "DEPENDENT_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(-224, 48)
+position = Vector2(-96, 136)
 NAME = "Cursor Override"
 DESCRIPTION = "If on, the laser can be taken control of by holding LMB.
 Otherwise, LiDAR Auto-Targetting always has control."
@@ -1383,7 +1383,7 @@ PRE_BOUGHT = true
 Cost = SubResource("Resource_b0qw6")
 
 [node name="FocusFire" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1823743477 node_paths=PackedStringArray("PARENT_UPGRADE", "INCLUDE_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(-176, 48)
+position = Vector2(-96, 224)
 NAME = "Focus Fire"
 DESCRIPTION = "When manually controlling the laser, if
 the laser connects with something, then
@@ -1403,7 +1403,7 @@ PRE_BOUGHT = true
 Cost = SubResource("Resource_mtpwj")
 
 [node name="PriorityResource" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=1475335120 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(-272, 48)
+position = Vector2(-96, 176)
 NAME = "Prioritize Resources"
 DESCRIPTION = "If there's a resource in range, then the
 laser will target that."
@@ -1418,7 +1418,7 @@ START_ENABLED = false
 Cost = SubResource("Resource_bwu7r")
 
 [node name="ArtemisSetting" parent="Camera2D/TechTree/BottomLeft/Laser" unique_id=338858807 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-160, 272)
+position = Vector2(-96, 264)
 NAME = "ARTEMIS SETTING"
 DESCRIPTION = "ARTEMIS SETTING DESCRIPTION"
 INTERNAL_NAME = "ArtemisSetting"
@@ -1458,7 +1458,7 @@ Cost = SubResource("Resource_3icrg")
 [node name="Shield" type="Node2D" parent="Camera2D/TechTree/BottomLeft" unique_id=2137354476]
 
 [node name="EnergyShield" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=1112825199 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-352, 96)
+position = Vector2(-160, 32)
 NAME = "Shield Projector"
 DESCRIPTION = "When asteroids enter an area within 1.5
 units of your ship, they get deflected at the cost of
@@ -1467,12 +1467,11 @@ Bodies cannot be deflected again if they stay within
 range."
 INTERNAL_NAME = "EnergyShield"
 SPRITE = ExtResource("32_8q8er")
-PARENT_UPGRADE = NodePath("../../Laser/SpareBattery")
-REQUIRE_MAX_PARENT = true
+PARENT_UPGRADE = NodePath("../../BluntRes")
 Cost = SubResource("Resource_1s2c7")
 
 [node name="BackupPower" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=357666669 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-416, 64)
+position = Vector2(-224, 32)
 NAME = "Backup Power"
 DESCRIPTION = "The shield first draws from a dedicated backup
 power reserve, for 15 extra energy."
@@ -1482,7 +1481,7 @@ PARENT_UPGRADE = NodePath("../EnergyShield")
 Cost = SubResource("Resource_kjgy2")
 
 [node name="ChargedShield" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=393879306 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-416, 128)
+position = Vector2(-224, 96)
 NAME = "Charged Shield"
 DESCRIPTION = "Deflected bodies take 25% of their max health
 as damage, but deflections take an additional
@@ -1493,7 +1492,7 @@ PARENT_UPGRADE = NodePath("../EnergyShield")
 Cost = SubResource("Resource_3acin")
 
 [node name="Fuse" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=420838662 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-480, 64)
+position = Vector2(-288, 32)
 NAME = "Industrial Fuse"
 DESCRIPTION = "The energy consumed by the shield is capped at
 5 (-1 per level) energy per hit."
@@ -1504,7 +1503,7 @@ MAX_LEVEL = 3
 Cost = SubResource("Resource_7m4g1")
 
 [node name="ReverseCharger" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=234971209 node_paths=PackedStringArray("PARENT_UPGRADE") instance=ExtResource("4_r883k")]
-position = Vector2(-544, 64)
+position = Vector2(-352, 32)
 NAME = "Alternating Charger"
 DESCRIPTION = "If Solar Cell is active, the backup battery
 recharges at 1e/s, up to 20 energy.
@@ -1517,7 +1516,7 @@ PARENT_UPGRADE = NodePath("../Fuse")
 Cost = SubResource("Resource_655yx")
 
 [node name="Tesla" parent="Camera2D/TechTree/BottomLeft/Shield" unique_id=1127779532 node_paths=PackedStringArray("PARENT_UPGRADE", "REQUIRED_UPGRADES") instance=ExtResource("4_r883k")]
-position = Vector2(-480, 128)
+position = Vector2(-288, 96)
 NAME = "Plasma Bubble"
 DESCRIPTION = "Zaps and repulses threats for 5% of
 their maximum health every second.

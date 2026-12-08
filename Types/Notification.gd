@@ -4,18 +4,18 @@ class_name Notification
 @export var Duration: float = 3
 var _timeLeft: float = 3
 
-static var HydroponicTex := preload("res://Assets/Hangar/Upgrades/Hydroponics.png")
-static var FurnaceTex := preload("res://Assets/Hangar/Upgrades/Combustor.png")
-static var ComposterTex := preload("res://Assets/Hangar/Upgrades/Composter.png")
-static var RecyclerTex := preload("res://Assets/Hangar/Upgrades/Recycler.png")
-static var SynthesizerTex := preload("res://Assets/Hangar/Upgrades/Processor.png")
-static var UpcyclerTex := preload("res://Assets/Hangar/Upgrades/Upcycler.png")
-static var KilnTex := preload("res://Assets/Hangar/Upgrades/Kiln.png")
-static var ScrapperTex := preload("res://Assets/Hangar/Upgrades/Scrapper.png")
-static var ForgeTex := preload("res://Assets/Hangar/Upgrades/Forge.png")
-static var HephaestusTex := preload("res://Assets/Hangar/Upgrades/Anvil.png")
-static var RTGTex := preload("res://Assets/Hangar/Upgrades/RTG.png")
-static var DemeterTex := preload("res://Assets/Hangar/Upgrades/Demeter.png")
+static var HydroponicTex := preload("uid://cuj3o7e7acbec")
+static var FurnaceTex := preload("uid://cc5r121ta6sp3")
+static var ComposterTex := preload("uid://d3co77d71fwlt")
+static var RecyclerTex := preload("uid://c6ndxo4borumr")
+static var SynthesizerTex := preload("uid://dij5wogx1t380")
+static var UpcyclerTex := preload("uid://kv5qlp478v4p")
+static var KilnTex := preload("uid://dv68arsrmso82")
+static var ScrapperTex := preload("uid://81nu82cqlylw")
+static var ForgeTex := preload("uid://cu8ms7ebsdoxm")
+static var HephaestusTex := preload("uid://bv450k00ppwgd")
+static var RTGTex := preload("uid://cn74d11hdi4on")
+static var DemeterTex := preload("uid://y7v7rhgcoxgc")
 
 enum Sources {
 	HYDROPONIC,

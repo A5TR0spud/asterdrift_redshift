@@ -13,6 +13,7 @@
 * Adjusted some sprites
 * Buffed Artemis x Apollo from 60% of Artemis' power to 100%
 * Alternating Charger now triggers at 16.67% instead of 5
+* Shield Projector is now a direct upgrade to Impact-Resistant Hull. Price of non-core materials halved.
 * Adjusted Core Forge price:
 	* 3 cores -> 0
 	* 32 metal -> 48
